@@ -1,0 +1,195 @@
+{
+  "root_group": {
+    "groups": [],
+    "checks": [],
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "options": {
+    "summaryTimeUnit": "",
+    "noColor": false,
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ]
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 1607.7152
+  },
+  "metrics": {
+    "http_reqs": {
+      "values": {
+        "count": 2,
+        "rate": 1.2440014251280327
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.5278,
+        "avg": 0.5278,
+        "med": 0.5278,
+        "p(90)": 0.5278,
+        "p(95)": 0.5278,
+        "max": 0.5278
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 2,
+        "min": 2,
+        "max": 2
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 11.4279,
+        "avg": 11.681149999999999,
+        "med": 11.681149999999999,
+        "p(90)": 11.88375,
+        "p(95)": 11.909075,
+        "max": 11.9344
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 2,
+        "max": 2,
+        "value": 2
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 1604.68908,
+        "p(95)": 1605.18099,
+        "max": 1605.6729,
+        "min": 1595.8347,
+        "avg": 1600.7538,
+        "med": 1600.7538
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 126.7556,
+        "avg": 132.69585,
+        "med": 132.69585,
+        "p(90)": 137.44805,
+        "p(95)": 138.042075,
+        "max": 138.6361
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 2382,
+        "rate": 1481.605697327487
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0.51435,
+        "med": 0.51435,
+        "p(90)": 0.9258299999999999,
+        "p(95)": 0.9772649999999999,
+        "max": 1.0287
+      }
+    },
+    "iterations": {
+      "values": {
+        "count": 2,
+        "rate": 1.2440014251280327
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 138.6361,
+        "min": 126.7556,
+        "avg": 132.69585,
+        "med": 132.69585,
+        "p(90)": 137.44805,
+        "p(95)": 138.042075
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 851,
+        "rate": 529.322606391978
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 2
+      }
+    },
+    "http_req_waiting": {
+      "values": {
+        "p(95)": 137.99063999999998,
+        "max": 138.6361,
+        "min": 125.7269,
+        "avg": 132.1815,
+        "med": 132.1815,
+        "p(90)": 137.34518
+      },
+      "type": "trend",
+      "contains": "time"
+    }
+  }
+}

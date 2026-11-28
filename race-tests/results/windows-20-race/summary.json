@@ -1,0 +1,6455 @@
+{
+  "runId": "2026-10-21T11-12-54-race",
+  "mode": "race",
+  "stagger": 0,
+  "startedAt": "2026-10-21T11:13:44.617Z",
+  "baseUrl": "http://localhost:3000",
+  "rounds": 10,
+  "scenarios": [
+    {
+      "id": "S1",
+      "title": "Nhiều người cùng đặt đúng một slot (event 1-1)",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-01-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            586,
+            564,
+            588,
+            597,
+            594,
+            19016,
+            563,
+            591,
+            566,
+            568
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-01-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            625,
+            616,
+            617,
+            627,
+            620,
+            613,
+            632,
+            656,
+            623,
+            624
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-01-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            566,
+            561,
+            574,
+            562,
+            565,
+            569,
+            558,
+            554,
+            571,
+            596
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-01-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            500,
+            511,
+            515,
+            498,
+            551,
+            509,
+            501,
+            507,
+            514,
+            506
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-01-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            477,
+            474,
+            467,
+            475,
+            469,
+            471,
+            480,
+            503,
+            479,
+            472
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-01-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            461,
+            487,
+            459,
+            453,
+            451,
+            469,
+            464,
+            458,
+            456,
+            462
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-01-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            562,
+            564,
+            594,
+            573,
+            566,
+            572,
+            538,
+            567,
+            561,
+            569
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-01-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            463,
+            466,
+            491,
+            461,
+            467,
+            469,
+            462,
+            459,
+            474,
+            465
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-01-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            461,
+            451,
+            465,
+            457,
+            454,
+            460,
+            433,
+            486,
+            463,
+            456
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-01-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            465,
+            459,
+            438,
+            440,
+            461,
+            463,
+            466,
+            436,
+            483,
+            437
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S2",
+      "title": "Đặt đồng thời các slot chồng lấn nhưng lệch giờ bắt đầu / khác event type",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-04-15T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: p6Bv4BjR(09:00–09:30 accepted), cmZKrdG2(09:09–09:39 accepted), tiqiwMXK(09:03–09:33 accepted), f48bUesT(08:54–09:54 accepted), 9yGf6nUU(09:12–09:42 accepted), 9rnrMGVy(09:27–09:57 accepted), mZ9Tw9E3(09:21–09:51 accepted), bpDwsRZv(08:36–09:36 accepted), nR1rYesF(08:45–09:45 accepted), t86XmKzr(09:18–09:48 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            790,
+            798,
+            801,
+            808,
+            807,
+            804,
+            805,
+            798,
+            803,
+            796
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-04-16T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: wQHYp3qp(08:45–09:45 accepted), 37dBvn81(09:21–09:51 accepted), 3DkebRbM(09:09–09:39 accepted), bcKpe8dc(09:18–09:48 accepted), uav2Ct83(09:27–09:57 accepted), 19tH1vfA(08:36–09:36 accepted), hhD66bZT(09:03–09:33 accepted), fuWTbbUU(09:00–09:30 accepted), oGJPjbiw(08:54–09:54 accepted), 2orVeizB(09:12–09:42 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            752,
+            754,
+            751,
+            752,
+            750,
+            748,
+            755,
+            751,
+            751,
+            754
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-04-17T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: j6SZ19HB(09:12–09:42 accepted), qouCmjcn(09:09–09:39 accepted), nnjsQtS8(09:00–09:30 accepted), qeX4YQbA(09:03–09:33 accepted), qRK4CzYv(08:54–09:54 accepted), skk6mu47(09:27–09:57 accepted), 99WtnRBv(09:18–09:48 accepted), nt6bAKwp(08:36–09:36 accepted), qZSb6gRf(08:45–09:45 accepted), nxARvSgQ(09:21–09:51 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            678,
+            674,
+            669,
+            679,
+            676,
+            673,
+            670,
+            672,
+            671,
+            672
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-04-18T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: dhPg3KsR(09:18–09:48 accepted), gGiAgNZS(08:45–09:45 accepted), tJ3Fe2Aj(08:36–09:36 accepted), 8ATdKZpD(08:54–09:54 accepted), wK4uiPPS(09:21–09:51 accepted), uRkv4j8B(09:12–09:42 accepted), djCYBreB(09:27–09:57 accepted), sCxwVeDK(09:03–09:33 accepted), 238Jn5k6(09:00–09:30 accepted), eQRdLRyJ(09:09–09:39 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            687,
+            686,
+            690,
+            683,
+            687,
+            689,
+            684,
+            688,
+            686,
+            685
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-04-19T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: uccCnY9k(09:27–09:57 accepted), 1m9CYpRd(09:03–09:33 accepted), 9iTxG3Qu(09:18–09:48 accepted), 4itVDgms(09:12–09:42 accepted), x54nXi2u(08:36–09:36 accepted), ubUA1NDa(09:09–09:39 accepted), ccZdUw1J(08:45–09:45 accepted), ow7wqTP2(08:54–09:54 accepted), eJ1j8ktn(09:00–09:30 accepted), ipeMA8n1(09:21–09:51 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            637,
+            646,
+            646,
+            642,
+            641,
+            645,
+            644,
+            639,
+            641,
+            642
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-04-20T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: qBt6c4MF(09:03–09:33 accepted), 16vu8tGM(09:09–09:39 accepted), faxWMZZ3(09:00–09:30 accepted), gGEZVEeh(08:54–09:54 accepted), d52f6tKN(09:18–09:48 accepted), m6vjVXSL(08:45–09:45 accepted), q8XYcEpj(09:12–09:42 accepted), snvjbk4e(09:21–09:51 accepted), aUTkvQT5(09:27–09:57 accepted), t5pSidkU(08:36–09:36 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            700,
+            696,
+            697,
+            695,
+            687,
+            684,
+            699,
+            695,
+            693,
+            690
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-04-21T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: 1uzVU6GY(09:03–09:33 accepted), 5b23KtAm(09:18–09:48 accepted), uSYgP6qH(09:21–09:51 accepted), iqx2Wy2A(09:09–09:39 accepted), cSHjUHQA(08:54–09:54 accepted), dVMBmWB9(09:00–09:30 accepted), fiNiNwNy(09:12–09:42 accepted), f3Fkc7hT(08:36–09:36 accepted), 6mjvV382(09:27–09:57 accepted), rkivP9S8(08:45–09:45 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            635,
+            637,
+            635,
+            633,
+            639,
+            636,
+            640,
+            631,
+            637,
+            634
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-04-22T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: p3vUdk7Q(09:00–09:30 accepted), 7NPdM6hT(09:09–09:39 accepted), f2QQYXi6(08:54–09:54 accepted), ie744pmh(08:36–09:36 accepted), w7WEL9hN(08:45–09:45 accepted), mEiF4u9U(09:12–09:42 accepted), f63LDqHQ(09:03–09:33 accepted), hNGiEimm(09:18–09:48 accepted), bNzvWSVz(09:27–09:57 accepted), 9TANNy2r(09:21–09:51 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            649,
+            648,
+            653,
+            649,
+            654,
+            655,
+            645,
+            643,
+            651,
+            645
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-04-23T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: xuyotZon(09:00–09:30 accepted), 35yFEvKa(08:45–09:45 accepted), tMDVeFYy(09:03–09:33 accepted), 7LGz46MK(08:36–09:36 accepted), h39yycKR(09:09–09:39 accepted), rCCzq2J3(09:12–09:42 accepted), dk515Pvh(09:18–09:48 accepted), fFBMtsTH(09:27–09:57 accepted), cpgnMkbP(08:54–09:54 accepted), jZAVNXkW(09:21–09:51 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            679,
+            664,
+            675,
+            666,
+            669,
+            679,
+            667,
+            657,
+            677,
+            674
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-04-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: o4qR1nNb(09:00–09:30 accepted), jFgajAui(08:45–09:45 accepted), rbtLmhgk(09:03–09:33 accepted), aLs7VS4B(08:36–09:36 accepted), 1eXVysEy(09:09–09:39 accepted), 7DiWBwCo(09:18–09:48 accepted), 9F2YfZDd(08:54–09:54 accepted), nyffc5XB(09:21–09:51 accepted), 2yCdsBW6(09:27–09:57 accepted), khgNiMdT(09:12–09:42 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            647,
+            651,
+            638,
+            646,
+            634,
+            650,
+            645,
+            646,
+            642,
+            642
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S3",
+      "title": "Tranh chấp ghế đầu tiên của event có ghế (seated, 3 chỗ, slot đang trống)",
+      "invariant": "I2 – không vượt 3 ghế; I2b – còn ghế thì không được từ chối người đặt",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-07-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            317,
+            323,
+            357,
+            326,
+            319,
+            320
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-07-25T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            289,
+            285,
+            288,
+            283,
+            286,
+            322
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-07-26T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            291,
+            282,
+            289,
+            324,
+            286,
+            287
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-07-27T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            288,
+            280,
+            286,
+            283,
+            285,
+            323
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-07-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            285,
+            321,
+            283,
+            283,
+            289,
+            287
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-07-29T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            282,
+            288,
+            324,
+            285,
+            289,
+            291
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-07-30T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            288,
+            287,
+            284,
+            286,
+            321,
+            282
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-07-31T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            282,
+            284,
+            317,
+            283,
+            280,
+            286
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-08-01T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            297,
+            336,
+            302,
+            301,
+            296,
+            298
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-08-02T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I2b",
+              "detail": "Chỉ 1/3 người đặt được dù slot còn ghế; bị từ chối: 409:booking_conflict_error"
+            }
+          ],
+          "observed": {
+            "success": 1,
+            "seats": 1,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            310,
+            314,
+            306,
+            349,
+            309,
+            316
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S4",
+      "title": "Nhiều người cùng giành 2 ghế còn lại của slot seated đã có 1 người",
+      "invariant": "I2 – không vượt 3 ghế; I2b – đúng 2 người được nhận",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-11-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            308,
+            313,
+            279,
+            304,
+            306,
+            316
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-11-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            294,
+            301,
+            298,
+            265,
+            304,
+            295
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-11-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            267,
+            273,
+            239,
+            276,
+            264,
+            268
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-11-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            264,
+            268,
+            236,
+            263,
+            275,
+            270
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-11-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            280,
+            273,
+            264,
+            265,
+            239,
+            269
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-11-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            275,
+            272,
+            273,
+            242,
+            265,
+            280
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-11-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            274,
+            247,
+            270,
+            278,
+            275,
+            283
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-11-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            270,
+            266,
+            261,
+            273,
+            264,
+            238
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-11-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            275,
+            270,
+            236,
+            261,
+            264,
+            259
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-11-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            330,
+            300,
+            334,
+            342,
+            331,
+            337
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S5",
+      "title": "Nhiều người cùng đặt một slot của event cần xác nhận (PENDING giữ chỗ)",
+      "invariant": "I3 – tối đa 1 booking accepted/pending cho một slot",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-02-09T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: 3J3poDLJ(09:00–09:30 pending), pqHaU56m(09:00–09:30 pending), mzFuzeap(09:00–09:30 pending), 5T13toyk(09:00–09:30 pending), gR7hqxMi(09:00–09:30 pending), 7nd41jR1(09:00–09:30 pending), bmcqMESg(09:00–09:30 pending), bZpMTwmc(09:00–09:30 pending), pJyjBnJH(09:00–09:30 pending), tRiGyQA6(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            636,
+            627,
+            626,
+            623,
+            627,
+            633,
+            630,
+            614,
+            632,
+            639
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-02-10T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: evoRWBz6(09:00–09:30 pending), vEjZu1oZ(09:00–09:30 pending), 6mbU65xq(09:00–09:30 pending), brKSX43x(09:00–09:30 pending), 2uMqERLk(09:00–09:30 pending), frFbRc7u(09:00–09:30 pending), f8ZCRJFy(09:00–09:30 pending), 2rjwYK5c(09:00–09:30 pending), wHwuT8WM(09:00–09:30 pending), 8BTSx6Dm(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            636,
+            635,
+            640,
+            641,
+            637,
+            646,
+            637,
+            644,
+            638,
+            639
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-02-11T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: 1ocXmFs2(09:00–09:30 pending), riqXDaYQ(09:00–09:30 pending), jmVYDWMH(09:00–09:30 pending), rxXzKb24(09:00–09:30 pending), j8frF36H(09:00–09:30 pending), t59cCDb7(09:00–09:30 pending), w29Hzq7j(09:00–09:30 pending), kdNtcz52(09:00–09:30 pending), vitvotr8(09:00–09:30 pending), 5uxZef79(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            649,
+            645,
+            645,
+            637,
+            642,
+            651,
+            636,
+            644,
+            634,
+            643
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-02-12T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: 1bCmmLSw(09:00–09:30 pending), 9KakCPUf(09:00–09:30 pending), 8iEXbLZP(09:00–09:30 pending), fCrYVYdK(09:00–09:30 pending), bnPy2SNQ(09:00–09:30 pending), rgKe6U7N(09:00–09:30 pending), 2B35otmj(09:00–09:30 pending), gC1AVBqU(09:00–09:30 pending), 251DWJRH(09:00–09:30 pending), 52fRQFMM(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            621,
+            626,
+            628,
+            629,
+            620,
+            628,
+            628,
+            626,
+            629,
+            634
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-02-13T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "36 cặp chồng giờ giữa 9 booking active: dHkxgmpR(09:00–09:30 pending), a7V7yXLk(09:00–09:30 pending), d9rnQ3FC(09:00–09:30 pending), iLiLe45j(09:00–09:30 pending), wyq5xGuq(09:00–09:30 pending), vhH71CjW(09:00–09:30 pending), pbUxVFV7(09:00–09:30 pending), 7a91uCBp(09:00–09:30 pending), drFA5kcd(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 9,
+            "activeBookings": 9,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 9,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            611,
+            610,
+            614,
+            608,
+            613,
+            614,
+            607,
+            608,
+            604,
+            459
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-02-14T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "36 cặp chồng giờ giữa 9 booking active: hoVd5RNH(09:00–09:30 pending), fJamkuyd(09:00–09:30 pending), 4Qe7hWNj(09:00–09:30 pending), 3Fs6DqHj(09:00–09:30 pending), uhRJrvp8(09:00–09:30 pending), aVhpoyWd(09:00–09:30 pending), rzi2C8Ko(09:00–09:30 pending), gAtK3Pvy(09:00–09:30 pending), bAmct3nD(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 9,
+            "activeBookings": 9,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 9,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            621,
+            609,
+            621,
+            624,
+            615,
+            478,
+            620,
+            623,
+            625,
+            623
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-02-15T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "36 cặp chồng giờ giữa 9 booking active: 2UrwLG2T(09:00–09:30 pending), jH6oif3N(09:00–09:30 pending), cbNeY8NX(09:00–09:30 pending), fWZLZWHb(09:00–09:30 pending), 1eTkic8F(09:00–09:30 pending), vEBw8xtU(09:00–09:30 pending), 5FyCFTqf(09:00–09:30 pending), sTLp7QXz(09:00–09:30 pending), dd9f4pmu(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 9,
+            "activeBookings": 9,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 9,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            607,
+            610,
+            605,
+            614,
+            604,
+            609,
+            473,
+            608,
+            607,
+            607
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-02-16T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: kKmovPQJ(09:00–09:30 pending), ug9f1f5M(09:00–09:30 pending), fa5REZ5s(09:00–09:30 pending), n639un5q(09:00–09:30 pending), 848whNQV(09:00–09:30 pending), 788yPxve(09:00–09:30 pending), krtQBVcf(09:00–09:30 pending), 4xFgHJC6(09:00–09:30 pending), kQE84n6X(09:00–09:30 pending), tdjynr7T(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            661,
+            657,
+            666,
+            670,
+            665,
+            660,
+            668,
+            664,
+            661,
+            667
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-02-17T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: pAWjGzGQ(09:00–09:30 pending), ojzpyMce(09:00–09:30 pending), kS3HwfTo(09:00–09:30 pending), pWPKTFhg(09:00–09:30 pending), iBApT667(09:00–09:30 pending), 3Znho6Wx(09:00–09:30 pending), 6neXbjLB(09:00–09:30 pending), 92ayWrBy(09:00–09:30 pending), 8qduw8do(09:00–09:30 pending), hSbN1Uf1(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            723,
+            715,
+            717,
+            725,
+            723,
+            710,
+            725,
+            717,
+            723,
+            723
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-02-18T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I3",
+              "detail": "45 cặp chồng giờ giữa 10 booking active: x2XhtBKf(09:00–09:30 pending), 7HrngvnM(09:00–09:30 pending), rP8E5577(09:00–09:30 pending), obdmzpFf(09:00–09:30 pending), wYM59mYg(09:00–09:30 pending), cWXD5h6S(09:00–09:30 pending), 43oxUeip(09:00–09:30 pending), bs86nkDy(09:00–09:30 pending), anStWhfE(09:00–09:30 pending), 3o6PtXUi(09:00–09:30 pending)"
+            }
+          ],
+          "observed": {
+            "success": 10,
+            "activeBookings": 10,
+            "statuses": [
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 10
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            653,
+            638,
+            645,
+            647,
+            637,
+            643,
+            643,
+            644,
+            640,
+            644
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S6",
+      "title": "Đổi lịch (reschedule) đồng thời cùng một booking sang nhiều slot khác nhau",
+      "invariant": "I4 – một booking gốc sinh tối đa 1 booking mới còn hiệu lực",
+      "n": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-05-19T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc bQTKGQoPEp6w2Pzkcay2fY sinh ra 5 booking mới cùng ACCEPTED: 14:00, 10:00, 12:00, 11:00, 13:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            385,
+            455,
+            423,
+            466,
+            347
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-05-20T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc 7ZZFB5vfWbFuY2bJbtYwkQ sinh ra 5 booking mới cùng ACCEPTED: 11:00, 12:00, 13:00, 10:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            475,
+            375,
+            410,
+            445,
+            487
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-05-21T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc hqyqxgpf1arooN4FRdzugc sinh ra 5 booking mới cùng ACCEPTED: 14:00, 11:00, 12:00, 13:00, 10:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            411,
+            338,
+            367,
+            399,
+            303
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-05-22T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc ruxRATMWDFKfWZCtqSMEH7 sinh ra 5 booking mới cùng ACCEPTED: 11:00, 12:00, 10:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            386,
+            319,
+            350,
+            414,
+            432
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-05-23T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc rgrwTmrUcaHuuar3jCQnA7 sinh ra 5 booking mới cùng ACCEPTED: 11:00, 14:00, 13:00, 12:00, 10:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            419,
+            311,
+            405,
+            377,
+            341
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-05-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc nHc3wXhGFrom6ggjBmhRzV sinh ra 5 booking mới cùng ACCEPTED: 11:00, 10:00, 13:00, 12:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            657,
+            601,
+            760,
+            707,
+            782
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-05-25T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc v2GNCUSYcpuhzmNaLe21aZ sinh ra 5 booking mới cùng ACCEPTED: 11:00, 12:00, 10:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            671,
+            553,
+            619,
+            729,
+            744
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-05-26T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc gP3oPcCTervBZ7ySKZVQe3 sinh ra 5 booking mới cùng ACCEPTED: 10:00, 12:00, 13:00, 14:00, 11:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            641,
+            832,
+            707,
+            761,
+            811
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-05-27T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc wDBpa5MqoBvZfZE5bEzn5b sinh ra 5 booking mới cùng ACCEPTED: 11:00, 14:00, 12:00, 10:00, 13:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            403,
+            307,
+            375,
+            419,
+            343
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-05-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc htoWdz8Rxx4m3JBYKm3MhF sinh ra 5 booking mới cùng ACCEPTED: 10:00, 14:00, 11:00, 12:00, 13:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            311,
+            375,
+            409,
+            424,
+            344
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S7",
+      "title": "Hủy và đổi lịch cùng lúc trên một booking",
+      "invariant": "I5 – nếu lệnh hủy báo thành công thì không còn booking nào của cuộc hẹn đó active",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-08-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 400,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            7583,
+            128
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-08-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active mcJxJvkHd7Fa1k89i4MquS (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1348,
+            271
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-08-29T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active s98X19XfQ7abYCjkNXh2Fc (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            121,
+            185
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-08-30T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active a23gZhp6QZKph47v4oxEEx (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            138,
+            209
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-08-31T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active ejiD4kVqrSLjWCs2ZYBBtm (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            115,
+            174
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-09-01T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active 5NPc2RsXkDN6wbSd3Sk2jQ (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            114,
+            176
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-09-02T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active 5qiLkD1CNGk925YGa7zggo (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            117,
+            177
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-09-03T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active oyXLj8TJm8C1azgYXigB99 (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            161,
+            228
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-09-04T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active qhKvunnSaE52xurcYfcE7C (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            117,
+            176
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-09-05T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "Hủy trả 200 nhưng vẫn còn booking active 23Go7NLfhsQtf9NTvdSBFh (reschedule trả 200)"
+            }
+          ],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 200,
+            "aliveChildren": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            118,
+            174
+          ]
+        }
+      ],
+      "failedRounds": 9,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S8",
+      "title": "Vượt giới hạn 1 booking/ngày khi đặt đồng thời nhiều giờ khác nhau",
+      "invariant": "I6 – số booking active trong ngày ≤ bookingLimits.PER_DAY (=1)",
+      "n": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-12-05T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            703,
+            691,
+            698,
+            701,
+            695,
+            691,
+            700,
+            701
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-12-06T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            557,
+            546,
+            552,
+            550,
+            553,
+            558,
+            552,
+            555
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-12-07T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            587,
+            571,
+            588,
+            590,
+            578,
+            591,
+            589,
+            586
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-12-08T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            531,
+            529,
+            545,
+            549,
+            542,
+            538,
+            545,
+            548
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-12-09T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            543,
+            544,
+            542,
+            540,
+            547,
+            541,
+            536,
+            546
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-12-10T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            557,
+            554,
+            553,
+            556,
+            557,
+            552,
+            555,
+            556
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-12-11T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            527,
+            539,
+            534,
+            542,
+            542,
+            526,
+            529,
+            543
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-12-12T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 2,
+          "latencyMs": [
+            537,
+            533,
+            541,
+            536,
+            537,
+            541,
+            535,
+            544
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-12-13T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            568,
+            578,
+            576,
+            584,
+            561,
+            576,
+            569,
+            579
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-12-14T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "8 booking active trong cùng ngày, giới hạn là 1: 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00"
+            }
+          ],
+          "observed": {
+            "success": 8,
+            "activeBookings": 8
+          },
+          "statusCounts": {
+            "200": 8
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            567,
+            573,
+            573,
+            570,
+            552,
+            564,
+            571,
+            572
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S9",
+      "title": "Hai booking khác nhau cùng được đổi lịch sang đúng một slot trống",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-03-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            152,
+            123
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-03-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            115,
+            147
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-03-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            150,
+            115
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-03-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            151,
+            120
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-03-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            118,
+            151
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-03-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            166,
+            125
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-03-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            120,
+            153
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-03-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            153,
+            121
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-03-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            115,
+            146
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-03-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            118,
+            151
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S10",
+      "title": "Đổi lịch một booking sang slot X đúng lúc có người đặt mới vào slot X",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-06-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            136,
+            147
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-06-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            130,
+            142
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-06-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            132,
+            143
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-06-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            157,
+            167
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-06-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            134,
+            145
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-06-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            147,
+            156
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-06-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            121,
+            129
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-06-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            133,
+            139
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-07-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            131,
+            141
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-07-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            127,
+            139
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S11",
+      "title": "Đặt các slot sát nhau trong khi event có thời gian đệm (buffer) 30 phút sau cuộc hẹn",
+      "invariant": "I8 – hai booking liền kề của host cách nhau ≥ buffer (30 phút)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-10-01T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            402,
+            403,
+            401,
+            402,
+            404,
+            403
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-10-02T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            394,
+            397,
+            394,
+            396,
+            398,
+            396
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-10-03T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            500,
+            500,
+            500,
+            502,
+            502,
+            499
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-10-04T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            399,
+            399,
+            398,
+            401,
+            399,
+            402
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-10-05T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            427,
+            429,
+            426,
+            429,
+            426,
+            427
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-10-06T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            397,
+            400,
+            398,
+            396,
+            399,
+            398
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-10-07T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            393,
+            397,
+            396,
+            398,
+            398,
+            395
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-10-08T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            409,
+            407,
+            408,
+            409,
+            406,
+            408
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-10-09T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            436,
+            433,
+            436,
+            434,
+            435,
+            433
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-10-10T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:00 và 09:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 09:30 và 10:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:00 và 10:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 10:30 và 11:00 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            },
+            {
+              "invariant": "I8",
+              "detail": "Booking 11:00 và 11:30 chỉ cách nhau 0 phút (buffer yêu cầu 30)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            407,
+            404,
+            406,
+            403,
+            406,
+            405
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S12",
+      "title": "Vượt giới hạn tổng thời lượng 30 phút/ngày khi đặt đồng thời nhiều giờ khác nhau",
+      "invariant": "I9 – tổng thời lượng booking active trong ngày ≤ durationLimits.PER_DAY (30 phút)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-01-09T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            470,
+            469,
+            471,
+            470,
+            469,
+            466
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-01-10T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            415,
+            416,
+            413,
+            417,
+            417,
+            416
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-01-11T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            408,
+            411,
+            409,
+            406,
+            407,
+            410
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-01-12T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            436,
+            434,
+            436,
+            435,
+            435,
+            433
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-01-13T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            414,
+            413,
+            416,
+            417,
+            415,
+            415
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-01-14T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            439,
+            437,
+            438,
+            439,
+            438,
+            440
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-01-15T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            411,
+            407,
+            411,
+            410,
+            409,
+            410
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-01-16T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            466,
+            468,
+            467,
+            464,
+            469,
+            468
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-01-17T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            431,
+            431,
+            432,
+            430,
+            429,
+            432
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-01-18T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I9",
+              "detail": "Tổng thời lượng 180 phút trong ngày (6 booking), giới hạn 30 phút"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6,
+            "minutes": 180
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            413,
+            415,
+            417,
+            417,
+            413,
+            415
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S13",
+      "title": "Vượt giới hạn 1 booking/tuần khi đặt đồng thời vào các ngày khác nhau trong tuần",
+      "invariant": "I6 – số booking active trong tuần ≤ bookingLimits.PER_WEEK (=1)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-04-19T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            464,
+            469,
+            464,
+            467,
+            468,
+            467
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-04-20T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            412,
+            413,
+            413,
+            411,
+            414,
+            411
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-04-21T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            419,
+            419,
+            417,
+            421,
+            417,
+            422
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-04-22T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            465,
+            468,
+            467,
+            469,
+            469,
+            467
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-04-23T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            416,
+            418,
+            419,
+            420,
+            421,
+            420
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-04-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            590,
+            592,
+            588,
+            589,
+            587,
+            591
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-04-25T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            562,
+            559,
+            562,
+            559,
+            563,
+            561
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-04-26T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            448,
+            449,
+            447,
+            451,
+            449,
+            451
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-04-27T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            878,
+            880,
+            876,
+            883,
+            879,
+            881
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-04-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I6",
+              "detail": "6 booking active trong cùng tuần, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            875,
+            871,
+            874,
+            869,
+            873,
+            876
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S14",
+      "title": "Một người đặt nhiều slot cùng lúc khi event giới hạn 1 booking đang hoạt động cho mỗi người đặt",
+      "invariant": "I10 – một người đặt có tối đa maxActiveBookingsPerBooker (=1) booking active",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-07-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            761,
+            751,
+            756,
+            759,
+            757,
+            760
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-07-29T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            766,
+            761,
+            764,
+            769,
+            767,
+            765
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-07-30T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            451,
+            452,
+            447,
+            451,
+            448,
+            449
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-07-31T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            415,
+            421,
+            417,
+            415,
+            414,
+            416
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-08-01T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            548,
+            546,
+            550,
+            549,
+            549,
+            547
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-08-02T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            437,
+            437,
+            436,
+            435,
+            437,
+            434
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-08-03T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            421,
+            418,
+            419,
+            420,
+            421,
+            418
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-08-04T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            466,
+            468,
+            466,
+            467,
+            464,
+            467
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-08-05T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            403,
+            403,
+            402,
+            404,
+            404,
+            405
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-08-06T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I10",
+              "detail": "Cùng một người đặt có 6 booking active, giới hạn là 1"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "activeBookings": 6
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            437,
+            436,
+            436,
+            437,
+            438,
+            433
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S15",
+      "title": "Hủy cùng một booking nhiều lần đồng thời (bấm hủy hai lần, nhiều tab)",
+      "invariant": "I5 – đúng 1 lệnh hủy thành công, các lệnh còn lại bị từ chối; booking cuối cùng ở trạng thái cancelled",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-11-05T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            377,
+            271,
+            197,
+            307,
+            232,
+            344
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-11-06T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            242,
+            352,
+            315,
+            206,
+            371,
+            278
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-11-07T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            312,
+            186,
+            262,
+            210,
+            236,
+            291
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-11-08T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            204,
+            306,
+            331,
+            257,
+            286,
+            235
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-11-09T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            206,
+            304,
+            282,
+            230,
+            181,
+            258
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-11-10T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            181,
+            303,
+            230,
+            253,
+            204,
+            283
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-11-11T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            281,
+            233,
+            256,
+            208,
+            312,
+            184
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-11-12T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            223,
+            193,
+            296,
+            316,
+            248,
+            274
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-11-13T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            281,
+            182,
+            206,
+            302,
+            258,
+            232
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-11-14T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I5",
+              "detail": "6 lệnh hủy cùng nhận HTTP 200 cho một booking (kỳ vọng đúng 1: mỗi lần 200 là một lần gửi mail/webhook hủy)"
+            }
+          ],
+          "observed": {
+            "success": 6,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 6
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            206,
+            279,
+            231,
+            297,
+            255,
+            183
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S16",
+      "title": "Cùng một người đặt nhiều lần đồng thời vào slot có ghế (không được chiếm nhiều ghế)",
+      "invariant": "I11 – một email chỉ chiếm tối đa 1 ghế trong một slot",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-02-13T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r1-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            245,
+            285,
+            280,
+            278,
+            269,
+            274
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-02-14T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r2-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            272,
+            264,
+            277,
+            265,
+            268,
+            236
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-02-15T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r3-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            428,
+            435,
+            426,
+            440,
+            432,
+            397
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-02-16T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r4-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            279,
+            278,
+            248,
+            291,
+            275,
+            287
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-02-17T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r5-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            283,
+            294,
+            280,
+            250,
+            284,
+            289
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-02-18T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r6-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            268,
+            239,
+            271,
+            265,
+            277,
+            280
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-02-19T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r7-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            284,
+            279,
+            278,
+            246,
+            287,
+            275
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-02-20T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r8-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            261,
+            263,
+            276,
+            272,
+            266,
+            236
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-02-21T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r9-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            275,
+            287,
+            282,
+            278,
+            277,
+            244
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-02-22T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I11",
+              "detail": "Email s16-r10-udup@k15.test chiếm 2 ghế trong cùng một slot"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "seatsOfSameEmail": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            280,
+            269,
+            263,
+            276,
+            266,
+            237
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S17",
+      "title": "Hai event type khác độ dài cùng đặt đúng một giờ bắt đầu của cùng host",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-05-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: xi8gVNEF(09:00–09:30 accepted), 3Lq1a2oB(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            809,
+            820,
+            898,
+            817,
+            807,
+            814,
+            800,
+            899,
+            804,
+            852
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-05-25T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: 2MiwvsTM(09:00–09:30 accepted), 43QXfSYK(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            817,
+            913,
+            827,
+            859,
+            824,
+            854,
+            821,
+            865,
+            911,
+            853
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-05-26T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: vRhUaT6a(09:00–10:00 accepted), wyMt4aYH(09:00–09:30 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            655,
+            686,
+            652,
+            638,
+            686,
+            635,
+            654,
+            633,
+            658,
+            635
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-05-27T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: 9XC6L7AZ(09:00–09:30 accepted), 7caLZz2o(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            446,
+            499,
+            443,
+            466,
+            447,
+            468,
+            500,
+            469,
+            444,
+            464
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-05-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: 6YAgRs12(09:00–10:00 accepted), jR9C2aB8(09:00–09:30 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            556,
+            590,
+            588,
+            531,
+            552,
+            535,
+            561,
+            534,
+            550,
+            536
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-05-29T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: k1hCXgr9(09:00–10:00 accepted), 66bM73Qm(09:00–09:30 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            458,
+            484,
+            464,
+            415,
+            487,
+            419,
+            459,
+            416,
+            460,
+            443
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-05-30T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: pxZC2qha(09:00–09:30 accepted), x2bVASST(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            434,
+            488,
+            419,
+            461,
+            418,
+            460,
+            481,
+            464,
+            415,
+            463
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-05-31T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: mBGazXub(09:00–09:30 accepted), h1FaoP1k(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            458,
+            478,
+            460,
+            483,
+            461,
+            511,
+            457,
+            476,
+            511,
+            480
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-06-01T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: bdwN4K4n(09:00–09:30 accepted), j6wgwYZ1(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            477,
+            451,
+            429,
+            448,
+            427,
+            447,
+            430,
+            479,
+            431,
+            446
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-06-02T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I1",
+              "detail": "1 cặp chồng giờ giữa 2 booking active: kXtSi6J6(09:00–09:30 accepted), vicuoL52(09:00–10:00 accepted)"
+            }
+          ],
+          "observed": {
+            "success": 2,
+            "activeBookings": 2
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 8
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            557,
+            558,
+            472,
+            499,
+            465,
+            498,
+            475,
+            495,
+            468,
+            502
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S18",
+      "title": "Tải cao: 30 người cùng đặt đúng một slot",
+      "invariant": "I1 – không chồng giờ; I7 – không lỗi 5xx / hết kết nối khi tải cao",
+      "n": 30,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-09-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1425,
+            1318,
+            1455,
+            1337,
+            1478,
+            1385,
+            1313,
+            1388,
+            1491,
+            1485,
+            1322,
+            1468,
+            1391,
+            1311,
+            1451,
+            1428,
+            1391,
+            1427,
+            1469,
+            1480,
+            1407,
+            1487,
+            1320,
+            1309,
+            1317,
+            1497,
+            1316,
+            1449,
+            1414,
+            1483
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-09-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1424,
+            1316,
+            1333,
+            1313,
+            1340,
+            1317,
+            1258,
+            1433,
+            1452,
+            1420,
+            1418,
+            1260,
+            1310,
+            1435,
+            1312,
+            1257,
+            1262,
+            1281,
+            1255,
+            1254,
+            1262,
+            1329,
+            1407,
+            1252,
+            1391,
+            1377,
+            1426,
+            1440,
+            1443,
+            1404
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-09-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1134,
+            1219,
+            1320,
+            1296,
+            1130,
+            1283,
+            1310,
+            1281,
+            1209,
+            1232,
+            1144,
+            1314,
+            1218,
+            1145,
+            1177,
+            1263,
+            1297,
+            1334,
+            1299,
+            1229,
+            1324,
+            1179,
+            1326,
+            1147,
+            1311,
+            1128,
+            1214,
+            1199,
+            1202,
+            1148
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-09-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1491,
+            1384,
+            1398,
+            1493,
+            1397,
+            1329,
+            1487,
+            1499,
+            1489,
+            1337,
+            1338,
+            1333,
+            1506,
+            1335,
+            1394,
+            1458,
+            1321,
+            1414,
+            1472,
+            1473,
+            1400,
+            1469,
+            1332,
+            1445,
+            1415,
+            1480,
+            1366,
+            1395,
+            1323,
+            1331
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-09-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1250,
+            1309,
+            1230,
+            1213,
+            1289,
+            1270,
+            1140,
+            1288,
+            1215,
+            1135,
+            1138,
+            1287,
+            1228,
+            1319,
+            1252,
+            1299,
+            1136,
+            1326,
+            1142,
+            1306,
+            1229,
+            1144,
+            1141,
+            1273,
+            1212,
+            1232,
+            1305,
+            1146,
+            1159,
+            1302
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-09-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1325,
+            1186,
+            1329,
+            1184,
+            1345,
+            1321,
+            1321,
+            1294,
+            1285,
+            1348,
+            1183,
+            1172,
+            1342,
+            1181,
+            1175,
+            1177,
+            1293,
+            1188,
+            1323,
+            1345,
+            1265,
+            1263,
+            1259,
+            1261,
+            1174,
+            1256,
+            1333,
+            1357,
+            1257,
+            1263
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-09-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1553,
+            1542,
+            1502,
+            1406,
+            1350,
+            1504,
+            1474,
+            1347,
+            1566,
+            1361,
+            1477,
+            1543,
+            1366,
+            1569,
+            1369,
+            1472,
+            1575,
+            1563,
+            1516,
+            1546,
+            1539,
+            1540,
+            1475,
+            1353,
+            1582,
+            1430,
+            1371,
+            1559,
+            1356,
+            1470
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-09-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1348,
+            1285,
+            1227,
+            1266,
+            1341,
+            1220,
+            1299,
+            1184,
+            1164,
+            1218,
+            1323,
+            1236,
+            1160,
+            1157,
+            1330,
+            1313,
+            1161,
+            1310,
+            1268,
+            1216,
+            1337,
+            1333,
+            1181,
+            1267,
+            1314,
+            1215,
+            1332,
+            1180,
+            1163,
+            1182
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-09-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 2,
+          "latencyMs": [
+            1350,
+            1385,
+            1209,
+            1207,
+            1208,
+            1326,
+            1364,
+            1316,
+            1327,
+            1379,
+            1373,
+            1212,
+            1385,
+            1303,
+            1214,
+            1287,
+            1382,
+            1282,
+            1329,
+            1286,
+            1352,
+            1382,
+            1206,
+            1394,
+            1323,
+            1216,
+            1214,
+            1283,
+            1353,
+            1218
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-09-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 booking_conflict_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1308,
+            1440,
+            1471,
+            1466,
+            1455,
+            1439,
+            1421,
+            1464,
+            1339,
+            1374,
+            1438,
+            1399,
+            1450,
+            1286,
+            1341,
+            1343,
+            1284,
+            1289,
+            1366,
+            1363,
+            1287,
+            1452,
+            1375,
+            1398,
+            1435,
+            1400,
+            1283,
+            1278,
+            1277,
+            1290
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S19",
+      "title": "20 người đặt 20 slot khác nhau không chồng nhau cùng lúc (không được từ chối nhầm)",
+      "invariant": "I12 – slot độc lập không ảnh hưởng nhau: mọi request hợp lệ đều thành công",
+      "n": 20,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-12-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1383,
+            1418,
+            1348,
+            1402,
+            1349,
+            1318,
+            1403,
+            1382,
+            1411,
+            1409,
+            1399,
+            1317,
+            1317,
+            1348,
+            1315,
+            1402,
+            1379,
+            1426,
+            1381,
+            1381
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-12-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1302,
+            1402,
+            1285,
+            1409,
+            1402,
+            1407,
+            1429,
+            1403,
+            1302,
+            1300,
+            1303,
+            1410,
+            1404,
+            1304,
+            1280,
+            1427,
+            1427,
+            1300,
+            1401,
+            1405
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-12-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1443,
+            1445,
+            1375,
+            1493,
+            1488,
+            1498,
+            1443,
+            1372,
+            1371,
+            1510,
+            1491,
+            1496,
+            1368,
+            1373,
+            1494,
+            1368,
+            1483,
+            1512,
+            1495,
+            1494
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-12-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1321,
+            1233,
+            1232,
+            1348,
+            1414,
+            1403,
+            1404,
+            1234,
+            1348,
+            1412,
+            1385,
+            1404,
+            1403,
+            1410,
+            1412,
+            1413,
+            1234,
+            1231,
+            1242,
+            1241
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-12-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            2568,
+            2699,
+            2659,
+            2657,
+            2568,
+            2579,
+            2660,
+            2734,
+            2660,
+            2749,
+            2700,
+            2748,
+            2580,
+            2569,
+            2698,
+            2570,
+            2711,
+            2713,
+            2746,
+            2749
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-12-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1194,
+            1291,
+            1186,
+            1295,
+            1287,
+            1292,
+            1294,
+            1288,
+            1290,
+            1311,
+            1195,
+            1288,
+            1196,
+            1294,
+            1196,
+            1192,
+            1289,
+            1197,
+            1197,
+            1312
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-12-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1341,
+            1244,
+            1323,
+            1339,
+            1297,
+            1246,
+            1357,
+            1223,
+            1327,
+            1340,
+            1221,
+            1220,
+            1246,
+            1340,
+            1358,
+            1224,
+            1220,
+            1362,
+            1328,
+            1296
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-12-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1231,
+            1229,
+            1365,
+            1228,
+            1345,
+            1231,
+            1349,
+            1335,
+            1282,
+            1282,
+            1341,
+            1318,
+            1347,
+            1231,
+            1334,
+            1229,
+            1362,
+            1333,
+            1271,
+            1336
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-12-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            1281,
+            1206,
+            1380,
+            1316,
+            1403,
+            1387,
+            1205,
+            1405,
+            1335,
+            1406,
+            1194,
+            1283,
+            1388,
+            1202,
+            1284,
+            1283,
+            1402,
+            1409,
+            1377,
+            1399
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-12-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1,
+          "latencyMs": [
+            1348,
+            1357,
+            1353,
+            1339,
+            1312,
+            1313,
+            1345,
+            1350,
+            1260,
+            1355,
+            1353,
+            1347,
+            1345,
+            1262,
+            1315,
+            1263,
+            1355,
+            1350,
+            1264,
+            1314
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S20",
+      "title": "Hủy booking cũ và đặt booking mới vào đúng slot đó cùng lúc",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2032-03-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            97,
+            66
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2032-03-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            93,
+            60
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2032-03-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            87,
+            59
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2032-03-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            100,
+            68
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2032-03-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            91,
+            61
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2032-03-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            90,
+            63
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2032-03-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            99,
+            65
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2032-03-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            100,
+            58
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2032-03-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            88,
+            59
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2032-03-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 409,
+            "activeBookings": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 0,
+          "latencyMs": [
+            88,
+            58
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "finishedAt": "2026-10-21T11:21:12.832Z"
+}

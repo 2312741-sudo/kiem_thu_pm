@@ -1,0 +1,195 @@
+{
+  "metrics": {
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 10
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 2275.228,
+        "p(90)": 2358.08184,
+        "p(95)": 2358.56352,
+        "max": 2359.0452,
+        "min": 2263.0105,
+        "avg": 2292.05136
+      }
+    },
+    "http_req_blocked": {
+      "contains": "time",
+      "values": {
+        "min": 11.523,
+        "avg": 11.522999999999998,
+        "med": 11.523,
+        "p(90)": 11.523,
+        "p(95)": 11.523,
+        "max": 11.523
+      },
+      "type": "trend"
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 898.10034,
+        "p(95)": 898.58202,
+        "max": 899.0637,
+        "min": 800.3402,
+        "avg": 831.80098,
+        "med": 815.2465
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 899.0637,
+        "min": 800.3402,
+        "avg": 831.5339000000001,
+        "med": 814.7292,
+        "p(90)": 896.62776,
+        "p(95)": 897.84573
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 10,
+        "min": 10,
+        "max": 10
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "rate": 1699.167014091942,
+        "count": 4010
+      }
+    },
+    "http_reqs": {
+      "values": {
+        "rate": 4.237324224668185,
+        "count": 10
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "http_req_sending": {
+      "contains": "time",
+      "values": {
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "type": "trend"
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0.5169,
+        "min": 0,
+        "avg": 0.41352,
+        "med": 0.5169,
+        "p(90)": 0.5169,
+        "p(95)": 0.5169
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 10,
+        "min": 10,
+        "max": 10
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 7312,
+        "rate": 3098.331473077377
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 1.6362,
+        "min": 0,
+        "avg": 0.26708,
+        "med": 0,
+        "p(90)": 1.0947599999999997,
+        "p(95)": 1.3654799999999994
+      }
+    },
+    "iterations": {
+      "contains": "default",
+      "values": {
+        "count": 10,
+        "rate": 4.237324224668185
+      },
+      "type": "counter"
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 800.3402,
+        "avg": 831.80098,
+        "med": 815.2465,
+        "p(90)": 898.10034,
+        "p(95)": 898.58202,
+        "max": 899.0637
+      }
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": []
+  },
+  "options": {
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 2359.9799
+  }
+}

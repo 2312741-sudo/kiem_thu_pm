@@ -1,0 +1,56 @@
+[
+  {
+    "label": "reschedule-A",
+    "method": "POST",
+    "url": "http://localhost:3000/api/book/event",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "eventTypeId": 1204,
+      "start": "2029-03-20T15:00:00.000Z",
+      "end": "2029-03-20T15:30:00.000Z",
+      "timeZone": "UTC",
+      "language": "en",
+      "metadata": {},
+      "user": "k15host",
+      "rescheduleUid": "eGEjiFXW35G5rBebWdy7UZ",
+      "responses": {
+        "name": "s9-r6-ua",
+        "email": "s9-r6-ua@k15.test",
+        "location": {
+          "value": "inPerson",
+          "optionValue": ""
+        }
+      }
+    },
+    "delayMs": 0
+  },
+  {
+    "label": "reschedule-B",
+    "method": "POST",
+    "url": "http://localhost:3000/api/book/event",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "eventTypeId": 1204,
+      "start": "2029-03-20T15:00:00.000Z",
+      "end": "2029-03-20T15:30:00.000Z",
+      "timeZone": "UTC",
+      "language": "en",
+      "metadata": {},
+      "user": "k15host",
+      "rescheduleUid": "ubQ1v7hvmHRoyHzAzf2fJz",
+      "responses": {
+        "name": "s9-r6-ub",
+        "email": "s9-r6-ub@k15.test",
+        "location": {
+          "value": "inPerson",
+          "optionValue": ""
+        }
+      }
+    },
+    "delayMs": 0
+  }
+]

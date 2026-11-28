@@ -1,0 +1,195 @@
+{
+  "root_group": {
+    "groups": [],
+    "checks": [],
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "options": {
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 1953.4853
+  },
+  "metrics": {
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 14.4284,
+        "avg": 14.4284,
+        "med": 14.4284,
+        "p(90)": 14.4284,
+        "p(95)": 14.4284,
+        "max": 14.4284
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 1.5495,
+        "med": 1.5495,
+        "p(90)": 1.5495,
+        "p(95)": 1.5495,
+        "max": 1.5495,
+        "min": 1.5495
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0.23079,
+        "med": 0,
+        "p(90)": 0.4959999999999998,
+        "p(95)": 0.7524999999999993,
+        "max": 1.009
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 10
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 1922.5324,
+        "avg": 1930.73644,
+        "med": 1928.4532,
+        "p(90)": 1938.11609,
+        "p(95)": 1945.8006950000001,
+        "max": 1953.4853
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 10,
+        "min": 10,
+        "max": 10
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "max": 10,
+        "value": 10,
+        "min": 10
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 5.11905566937207,
+        "count": 10
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      }
+    },
+    "iterations": {
+      "values": {
+        "count": 10,
+        "rate": 5.11905566937207
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "rate": 2042.503212079456,
+        "count": 3990
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 0,
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 5802,
+        "rate": 2970.0760993696754
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 475.36149,
+        "p(95)": 483.046095,
+        "max": 490.7307,
+        "min": 459.2432,
+        "avg": 467.65830000000005,
+        "med": 465.36965
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 475.36149,
+        "p(95)": 483.046095,
+        "max": 490.7307,
+        "min": 459.2432,
+        "avg": 467.65830000000005,
+        "med": 465.36965
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 474.41044999999997,
+        "p(95)": 482.35587499999997,
+        "max": 490.3013,
+        "min": 458.8042,
+        "avg": 467.4275100000001,
+        "med": 465.36965
+      }
+    }
+  }
+}

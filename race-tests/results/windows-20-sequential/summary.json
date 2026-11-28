@@ -1,0 +1,5841 @@
+{
+  "runId": "2026-10-21T11-21-25-sequential",
+  "mode": "sequential",
+  "stagger": 0,
+  "startedAt": "2026-10-21T11:21:26.398Z",
+  "baseUrl": "http://localhost:3000",
+  "rounds": 10,
+  "scenarios": [
+    {
+      "id": "S1",
+      "title": "Nhiều người cùng đặt đúng một slot (event 1-1)",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-01-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 437,
+          "latencyMs": [
+            102,
+            42,
+            50,
+            41,
+            42,
+            41,
+            37,
+            40,
+            39,
+            40
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-01-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 434,
+          "latencyMs": [
+            103,
+            41,
+            38,
+            40,
+            40,
+            37,
+            39,
+            49,
+            49,
+            63
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-01-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 468,
+          "latencyMs": [
+            126,
+            54,
+            46,
+            41,
+            38,
+            41,
+            41,
+            40,
+            41,
+            45
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-01-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 513,
+          "latencyMs": [
+            111,
+            52,
+            117,
+            37,
+            42,
+            40,
+            37,
+            38,
+            39,
+            36
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-01-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 416,
+          "latencyMs": [
+            99,
+            42,
+            39,
+            39,
+            42,
+            38,
+            40,
+            41,
+            37,
+            39
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-01-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 406,
+          "latencyMs": [
+            101,
+            38,
+            39,
+            39,
+            39,
+            36,
+            39,
+            38,
+            36,
+            40
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-01-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 406,
+          "latencyMs": [
+            95,
+            39,
+            40,
+            39,
+            39,
+            37,
+            40,
+            40,
+            36,
+            39
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-01-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 412,
+          "latencyMs": [
+            95,
+            37,
+            38,
+            39,
+            42,
+            48,
+            37,
+            39,
+            38,
+            43
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-01-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 419,
+          "latencyMs": [
+            95,
+            44,
+            43,
+            42,
+            39,
+            37,
+            39,
+            43,
+            37,
+            40
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-01-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 408,
+          "latencyMs": [
+            98,
+            37,
+            38,
+            40,
+            39,
+            40,
+            41,
+            39,
+            36,
+            38
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S2",
+      "title": "Đặt đồng thời các slot chồng lấn nhưng lệch giờ bắt đầu / khác event type",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-04-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 404,
+          "latencyMs": [
+            97,
+            37,
+            39,
+            39,
+            39,
+            37,
+            40,
+            39,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-04-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 397,
+          "latencyMs": [
+            94,
+            38,
+            39,
+            39,
+            38,
+            35,
+            39,
+            39,
+            37,
+            39
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-04-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 402,
+          "latencyMs": [
+            96,
+            37,
+            39,
+            39,
+            38,
+            37,
+            38,
+            39,
+            38,
+            47
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-04-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 405,
+          "latencyMs": [
+            94,
+            37,
+            40,
+            39,
+            41,
+            37,
+            39,
+            40,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-04-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 585,
+          "latencyMs": [
+            120,
+            70,
+            157,
+            39,
+            40,
+            41,
+            43,
+            36,
+            39,
+            40
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-04-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 408,
+          "latencyMs": [
+            94,
+            41,
+            41,
+            41,
+            37,
+            39,
+            39,
+            38,
+            39,
+            41
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-04-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 452,
+          "latencyMs": [
+            105,
+            39,
+            40,
+            40,
+            39,
+            39,
+            44,
+            48,
+            59,
+            52
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-04-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 446,
+          "latencyMs": [
+            101,
+            45,
+            58,
+            46,
+            38,
+            42,
+            39,
+            37,
+            39,
+            40
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-04-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 409,
+          "latencyMs": [
+            93,
+            42,
+            43,
+            40,
+            38,
+            40,
+            39,
+            36,
+            38,
+            42
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-04-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 400,
+          "latencyMs": [
+            91,
+            39,
+            40,
+            41,
+            36,
+            39,
+            40,
+            36,
+            38,
+            39
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S3",
+      "title": "Tranh chấp ghế đầu tiên của event có ghế (seated, 3 chỗ, slot đang trống)",
+      "invariant": "I2 – không vượt 3 ghế; I2b – còn ghế thì không được từ chối người đặt",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-07-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 378,
+          "latencyMs": [
+            106,
+            83,
+            82,
+            54,
+            54,
+            53
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-07-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 370,
+          "latencyMs": [
+            108,
+            79,
+            82,
+            52,
+            49,
+            51
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-07-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 381,
+          "latencyMs": [
+            107,
+            79,
+            86,
+            56,
+            54,
+            50
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-07-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 387,
+          "latencyMs": [
+            115,
+            80,
+            82,
+            56,
+            54,
+            51
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-07-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 390,
+          "latencyMs": [
+            105,
+            81,
+            79,
+            53,
+            72,
+            53
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-07-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 523,
+          "latencyMs": [
+            124,
+            205,
+            85,
+            55,
+            53,
+            53
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-07-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 376,
+          "latencyMs": [
+            111,
+            83,
+            84,
+            51,
+            48,
+            49
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-07-31T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 377,
+          "latencyMs": [
+            105,
+            78,
+            84,
+            54,
+            56,
+            50
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-08-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 531,
+          "latencyMs": [
+            153,
+            131,
+            114,
+            61,
+            72,
+            72
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-08-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "seats": 3,
+            "bookingsForSlot": 1
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 450,
+          "latencyMs": [
+            124,
+            86,
+            119,
+            62,
+            58,
+            60
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S4",
+      "title": "Nhiều người cùng giành 2 ghế còn lại của slot seated đã có 1 người",
+      "invariant": "I2 – không vượt 3 ghế; I2b – đúng 2 người được nhận",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2027-11-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 364,
+          "latencyMs": [
+            91,
+            91,
+            67,
+            62,
+            53,
+            75
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2027-11-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 375,
+          "latencyMs": [
+            88,
+            100,
+            63,
+            61,
+            64,
+            65
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2027-11-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 357,
+          "latencyMs": [
+            101,
+            97,
+            56,
+            52,
+            52,
+            53
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2027-11-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 358,
+          "latencyMs": [
+            91,
+            87,
+            61,
+            61,
+            60,
+            62
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2027-11-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 347,
+          "latencyMs": [
+            92,
+            91,
+            57,
+            56,
+            52,
+            50
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2027-11-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 336,
+          "latencyMs": [
+            90,
+            87,
+            52,
+            51,
+            55,
+            58
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2027-11-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 348,
+          "latencyMs": [
+            90,
+            88,
+            52,
+            58,
+            60,
+            64
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2027-11-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 336,
+          "latencyMs": [
+            88,
+            86,
+            54,
+            50,
+            59,
+            60
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2027-11-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 338,
+          "latencyMs": [
+            79,
+            84,
+            60,
+            56,
+            58,
+            60
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2027-11-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 2,
+            "seats": 3
+          },
+          "statusCounts": {
+            "200": 2,
+            "409": 4
+          },
+          "messages": [
+            "409 booking_seats_full_error"
+          ],
+          "sendSpreadMs": 339,
+          "latencyMs": [
+            80,
+            86,
+            56,
+            59,
+            58,
+            58
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S5",
+      "title": "Nhiều người cùng đặt một slot của event cần xác nhận (PENDING giữ chỗ)",
+      "invariant": "I3 – tối đa 1 booking accepted/pending cho một slot",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-02-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 473,
+          "latencyMs": [
+            99,
+            45,
+            49,
+            49,
+            50,
+            46,
+            49,
+            46,
+            41,
+            43
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-02-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 501,
+          "latencyMs": [
+            99,
+            47,
+            56,
+            49,
+            50,
+            46,
+            51,
+            53,
+            50,
+            47
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-02-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 578,
+          "latencyMs": [
+            116,
+            49,
+            52,
+            49,
+            45,
+            62,
+            64,
+            89,
+            53,
+            52
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-02-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 569,
+          "latencyMs": [
+            153,
+            65,
+            48,
+            48,
+            47,
+            51,
+            46,
+            57,
+            53,
+            52
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-02-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 478,
+          "latencyMs": [
+            100,
+            48,
+            47,
+            50,
+            43,
+            51,
+            49,
+            49,
+            41,
+            51
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-02-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 533,
+          "latencyMs": [
+            97,
+            46,
+            46,
+            50,
+            56,
+            56,
+            62,
+            60,
+            60,
+            50
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-02-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 517,
+          "latencyMs": [
+            110,
+            44,
+            45,
+            49,
+            44,
+            44,
+            46,
+            68,
+            66,
+            155
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-02-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 510,
+          "latencyMs": [
+            99,
+            51,
+            57,
+            53,
+            48,
+            55,
+            49,
+            51,
+            49,
+            47
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-02-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 476,
+          "latencyMs": [
+            105,
+            43,
+            42,
+            48,
+            51,
+            49,
+            44,
+            47,
+            47,
+            54
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-02-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "statuses": [
+              "pending"
+            ]
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 503,
+          "latencyMs": [
+            106,
+            51,
+            49,
+            47,
+            44,
+            45,
+            44,
+            57,
+            59,
+            57
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S6",
+      "title": "Đổi lịch (reschedule) đồng thời cùng một booking sang nhiều slot khác nhau",
+      "invariant": "I4 – một booking gốc sinh tối đa 1 booking mới còn hiệu lực",
+      "n": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-05-19T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc kK1vaTULYkLEwYRTvHc4X5 sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 534,
+          "latencyMs": [
+            142,
+            132,
+            119,
+            141,
+            142
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-05-20T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc knBx8uh1rnsT3an9oVCfHJ sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 547,
+          "latencyMs": [
+            136,
+            142,
+            135,
+            133,
+            126
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-05-21T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc uHYJrSrdk1ej1tpJRUMHNU sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 502,
+          "latencyMs": [
+            122,
+            126,
+            118,
+            136,
+            146
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-05-22T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc 4wbLeVa1RQFBKCL9YxWaEV sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 551,
+          "latencyMs": [
+            163,
+            151,
+            124,
+            114,
+            115
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-05-23T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc jDuB1S41NQ2P5jR2Zjjxvp sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 545,
+          "latencyMs": [
+            131,
+            133,
+            137,
+            144,
+            120
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-05-24T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc 19YY9XVxPPAQ4BEmqQdPVH sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 688,
+          "latencyMs": [
+            128,
+            270,
+            168,
+            122,
+            113
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-05-25T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc mFt4QcTBfxBkzSUPFQPe4u sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 447,
+          "latencyMs": [
+            111,
+            111,
+            113,
+            112,
+            117
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-05-26T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc 2QQXbe4APHUioYUy7M6JgQ sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 455,
+          "latencyMs": [
+            114,
+            114,
+            118,
+            110,
+            112
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-05-27T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc v8YLYcrwh6MKvWDMjAo6Zd sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 446,
+          "latencyMs": [
+            111,
+            108,
+            113,
+            112,
+            110
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-05-28T09:00:00.000Z",
+          "pass": false,
+          "violations": [
+            {
+              "invariant": "I4",
+              "detail": "Booking gốc fEewYZBdEkC4J2RskuV3rc sinh ra 5 booking mới cùng ACCEPTED: 10:00, 11:00, 12:00, 13:00, 14:00"
+            }
+          ],
+          "observed": {
+            "success": 5,
+            "aliveChildren": 5,
+            "originalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 5
+          },
+          "messages": [],
+          "sendSpreadMs": 442,
+          "latencyMs": [
+            112,
+            111,
+            109,
+            109,
+            112
+          ]
+        }
+      ],
+      "failedRounds": 10,
+      "verdict": "FAIL"
+    },
+    {
+      "id": "S7",
+      "title": "Hủy và đổi lịch cùng lúc trên một booking",
+      "invariant": "I5 – nếu lệnh hủy báo thành công thì không còn booking nào của cuộc hẹn đó active",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-08-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 98,
+          "latencyMs": [
+            98,
+            27
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-08-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 98,
+          "latencyMs": [
+            98,
+            26
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-08-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 97,
+          "latencyMs": [
+            98,
+            29
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-08-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 94,
+          "latencyMs": [
+            94,
+            28
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-08-31T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 100,
+          "latencyMs": [
+            101,
+            29
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-09-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 95,
+          "latencyMs": [
+            96,
+            26
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-09-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 103,
+          "latencyMs": [
+            103,
+            28
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-09-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 99,
+          "latencyMs": [
+            98,
+            33
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-09-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 98,
+          "latencyMs": [
+            98,
+            38
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-09-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "reschedule": 400,
+            "aliveChildren": 0
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 1
+          },
+          "messages": [
+            "400 cancelled_bookings_cannot_be_rescheduled"
+          ],
+          "sendSpreadMs": 93,
+          "latencyMs": [
+            93,
+            25
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S8",
+      "title": "Vượt giới hạn 1 booking/ngày khi đặt đồng thời nhiều giờ khác nhau",
+      "invariant": "I6 – số booking active trong ngày ≤ bookingLimits.PER_DAY (=1)",
+      "n": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2028-12-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 284,
+          "latencyMs": [
+            97,
+            30,
+            32,
+            30,
+            33,
+            32,
+            29,
+            33
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2028-12-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 276,
+          "latencyMs": [
+            96,
+            29,
+            31,
+            28,
+            31,
+            32,
+            29,
+            32
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2028-12-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 284,
+          "latencyMs": [
+            97,
+            29,
+            31,
+            29,
+            33,
+            33,
+            32,
+            32
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2028-12-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 277,
+          "latencyMs": [
+            96,
+            30,
+            32,
+            29,
+            32,
+            31,
+            29,
+            32
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2028-12-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 281,
+          "latencyMs": [
+            94,
+            31,
+            32,
+            30,
+            32,
+            32,
+            30,
+            32
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2028-12-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 279,
+          "latencyMs": [
+            96,
+            29,
+            31,
+            30,
+            31,
+            32,
+            29,
+            32
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2028-12-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 282,
+          "latencyMs": [
+            96,
+            32,
+            31,
+            28,
+            32,
+            32,
+            30,
+            32
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2028-12-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 284,
+          "latencyMs": [
+            96,
+            31,
+            32,
+            30,
+            33,
+            32,
+            30,
+            33
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2028-12-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 281,
+          "latencyMs": [
+            97,
+            29,
+            32,
+            30,
+            32,
+            31,
+            29,
+            32
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2028-12-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 7
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 279,
+          "latencyMs": [
+            95,
+            31,
+            33,
+            29,
+            31,
+            31,
+            30,
+            31
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S9",
+      "title": "Hai booking khác nhau cùng được đổi lịch sang đúng một slot trống",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-03-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 109,
+          "latencyMs": [
+            109,
+            50
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-03-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 117,
+          "latencyMs": [
+            117,
+            48
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-03-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            50
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-03-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            71
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-03-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 132,
+          "latencyMs": [
+            132,
+            53
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-03-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 116,
+          "latencyMs": [
+            115,
+            51
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-03-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 108,
+          "latencyMs": [
+            109,
+            50
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-03-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 116,
+          "latencyMs": [
+            116,
+            56
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-03-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 115,
+          "latencyMs": [
+            116,
+            53
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-03-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            51
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S10",
+      "title": "Đổi lịch một booking sang slot X đúng lúc có người đặt mới vào slot X",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-06-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            37
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-06-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 110,
+          "latencyMs": [
+            110,
+            39
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-06-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            43
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-06-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 112,
+          "latencyMs": [
+            112,
+            38
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-06-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 114,
+          "latencyMs": [
+            114,
+            55
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-06-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 107,
+          "latencyMs": [
+            108,
+            39
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-06-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 109,
+          "latencyMs": [
+            108,
+            36
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-06-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 133,
+          "latencyMs": [
+            134,
+            40
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-07-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 108,
+          "latencyMs": [
+            109,
+            38
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-07-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeAtTarget": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 1
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 116,
+          "latencyMs": [
+            116,
+            41
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S11",
+      "title": "Đặt các slot sát nhau trong khi event có thời gian đệm (buffer) 30 phút sau cuộc hẹn",
+      "invariant": "I8 – hai booking liền kề của host cách nhau ≥ buffer (30 phút)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2029-10-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 567,
+          "latencyMs": [
+            130,
+            53,
+            231,
+            43,
+            110,
+            41
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2029-10-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 395,
+          "latencyMs": [
+            101,
+            47,
+            97,
+            44,
+            106,
+            43
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2029-10-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 417,
+          "latencyMs": [
+            132,
+            44,
+            101,
+            41,
+            99,
+            49
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2029-10-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 397,
+          "latencyMs": [
+            101,
+            39,
+            108,
+            39,
+            110,
+            49
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2029-10-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 392,
+          "latencyMs": [
+            98,
+            48,
+            102,
+            40,
+            106,
+            45
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2029-10-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 379,
+          "latencyMs": [
+            93,
+            40,
+            98,
+            46,
+            103,
+            43
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2029-10-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 409,
+          "latencyMs": [
+            95,
+            47,
+            112,
+            44,
+            111,
+            51
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2029-10-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 386,
+          "latencyMs": [
+            99,
+            41,
+            103,
+            40,
+            103,
+            51
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2029-10-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 395,
+          "latencyMs": [
+            103,
+            44,
+            111,
+            40,
+            97,
+            42
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2029-10-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 3,
+            "activeBookings": 3
+          },
+          "statusCounts": {
+            "200": 3,
+            "409": 3
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 590,
+          "latencyMs": [
+            103,
+            43,
+            297,
+            44,
+            104,
+            39
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S12",
+      "title": "Vượt giới hạn tổng thời lượng 30 phút/ngày khi đặt đồng thời nhiều giờ khác nhau",
+      "invariant": "I9 – tổng thời lượng booking active trong ngày ≤ durationLimits.PER_DAY (30 phút)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-01-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 253,
+          "latencyMs": [
+            107,
+            37,
+            36,
+            40,
+            32,
+            41
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-01-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 337,
+          "latencyMs": [
+            193,
+            34,
+            36,
+            33,
+            42,
+            34
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-01-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 250,
+          "latencyMs": [
+            117,
+            34,
+            32,
+            35,
+            32,
+            34
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-01-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 273,
+          "latencyMs": [
+            112,
+            39,
+            42,
+            38,
+            43,
+            38
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-01-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 361,
+          "latencyMs": [
+            219,
+            36,
+            34,
+            38,
+            34,
+            31
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-01-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 367,
+          "latencyMs": [
+            108,
+            58,
+            134,
+            33,
+            35,
+            39
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-01-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 230,
+          "latencyMs": [
+            101,
+            33,
+            30,
+            33,
+            32,
+            33
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-01-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 263,
+          "latencyMs": [
+            113,
+            31,
+            36,
+            45,
+            39,
+            35
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-01-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 238,
+          "latencyMs": [
+            101,
+            33,
+            34,
+            33,
+            37,
+            37
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-01-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1,
+            "minutes": 30
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 duration_limit_reached"
+          ],
+          "sendSpreadMs": 239,
+          "latencyMs": [
+            106,
+            34,
+            31,
+            35,
+            32,
+            31
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S13",
+      "title": "Vượt giới hạn 1 booking/tuần khi đặt đồng thời vào các ngày khác nhau trong tuần",
+      "invariant": "I6 – số booking active trong tuần ≤ bookingLimits.PER_WEEK (=1)",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-04-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 258,
+          "latencyMs": [
+            109,
+            35,
+            41,
+            35,
+            39,
+            46
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-04-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 303,
+          "latencyMs": [
+            155,
+            38,
+            33,
+            33,
+            45,
+            44
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-04-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 396,
+          "latencyMs": [
+            244,
+            38,
+            37,
+            41,
+            37,
+            40
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-04-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 398,
+          "latencyMs": [
+            231,
+            33,
+            37,
+            42,
+            55,
+            41
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-04-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 274,
+          "latencyMs": [
+            125,
+            37,
+            37,
+            37,
+            37,
+            40
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-04-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 259,
+          "latencyMs": [
+            110,
+            34,
+            40,
+            36,
+            39,
+            39
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-04-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 310,
+          "latencyMs": [
+            127,
+            52,
+            40,
+            45,
+            47,
+            44
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-04-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 268,
+          "latencyMs": [
+            122,
+            38,
+            36,
+            41,
+            32,
+            38
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-04-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 254,
+          "latencyMs": [
+            107,
+            33,
+            37,
+            35,
+            41,
+            36
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-04-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "401": 5
+          },
+          "messages": [
+            "401 booking_limit_reached"
+          ],
+          "sendSpreadMs": 261,
+          "latencyMs": [
+            118,
+            40,
+            36,
+            36,
+            33,
+            36
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S14",
+      "title": "Một người đặt nhiều slot cùng lúc khi event giới hạn 1 booking đang hoạt động cho mỗi người đặt",
+      "invariant": "I10 – một người đặt có tối đa maxActiveBookingsPerBooker (=1) booking active",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-07-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 264,
+          "latencyMs": [
+            118,
+            34,
+            39,
+            37,
+            35,
+            32
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-07-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 303,
+          "latencyMs": [
+            167,
+            35,
+            34,
+            33,
+            34,
+            33
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-07-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 238,
+          "latencyMs": [
+            112,
+            30,
+            33,
+            31,
+            32,
+            35
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-07-31T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 269,
+          "latencyMs": [
+            138,
+            39,
+            31,
+            29,
+            32,
+            29
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-08-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 438,
+          "latencyMs": [
+            144,
+            33,
+            42,
+            47,
+            171,
+            33
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-08-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 339,
+          "latencyMs": [
+            217,
+            28,
+            32,
+            31,
+            31,
+            29
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-08-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 239,
+          "latencyMs": [
+            113,
+            28,
+            32,
+            29,
+            36,
+            32
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-08-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 222,
+          "latencyMs": [
+            109,
+            27,
+            31,
+            27,
+            28,
+            27
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-08-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 342,
+          "latencyMs": [
+            211,
+            35,
+            32,
+            31,
+            32,
+            28
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-08-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 booker_limit_exceeded_error"
+          ],
+          "sendSpreadMs": 536,
+          "latencyMs": [
+            409,
+            30,
+            33,
+            30,
+            35,
+            29
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S15",
+      "title": "Hủy cùng một booking nhiều lần đồng thời (bấm hủy hai lần, nhiều tab)",
+      "invariant": "I5 – đúng 1 lệnh hủy thành công, các lệnh còn lại bị từ chối; booking cuối cùng ở trạng thái cancelled",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2030-11-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 277,
+          "latencyMs": [
+            107,
+            45,
+            31,
+            47,
+            48,
+            33
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2030-11-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 301,
+          "latencyMs": [
+            110,
+            51,
+            48,
+            46,
+            46,
+            47
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2030-11-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 288,
+          "latencyMs": [
+            112,
+            47,
+            32,
+            50,
+            47,
+            44
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2030-11-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 308,
+          "latencyMs": [
+            116,
+            54,
+            44,
+            48,
+            46,
+            45
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2030-11-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 334,
+          "latencyMs": [
+            126,
+            36,
+            47,
+            65,
+            59,
+            31
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2030-11-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 415,
+          "latencyMs": [
+            223,
+            50,
+            47,
+            49,
+            47,
+            47
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2030-11-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 245,
+          "latencyMs": [
+            99,
+            38,
+            22,
+            40,
+            46,
+            32
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2030-11-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 278,
+          "latencyMs": [
+            101,
+            37,
+            47,
+            49,
+            44,
+            32
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2030-11-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 241,
+          "latencyMs": [
+            96,
+            35,
+            30,
+            48,
+            32,
+            31
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2030-11-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "finalStatus": "cancelled"
+          },
+          "statusCounts": {
+            "200": 1,
+            "400": 5
+          },
+          "messages": [
+            "400 This booking has already been cancelled."
+          ],
+          "sendSpreadMs": 282,
+          "latencyMs": [
+            105,
+            37,
+            46,
+            48,
+            47,
+            46
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S16",
+      "title": "Cùng một người đặt nhiều lần đồng thời vào slot có ghế (không được chiếm nhiều ghế)",
+      "invariant": "I11 – một email chỉ chiếm tối đa 1 ghế trong một slot",
+      "n": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-02-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 392,
+          "latencyMs": [
+            199,
+            51,
+            48,
+            47,
+            48,
+            46
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-02-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 410,
+          "latencyMs": [
+            196,
+            58,
+            56,
+            49,
+            51,
+            48
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-02-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 401,
+          "latencyMs": [
+            202,
+            54,
+            50,
+            48,
+            47,
+            48
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-02-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 267,
+          "latencyMs": [
+            77,
+            45,
+            50,
+            49,
+            46,
+            46
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-02-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 252,
+          "latencyMs": [
+            77,
+            45,
+            44,
+            45,
+            41,
+            44
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-02-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 311,
+          "latencyMs": [
+            75,
+            49,
+            58,
+            65,
+            63,
+            53
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-02-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 306,
+          "latencyMs": [
+            92,
+            55,
+            54,
+            54,
+            50,
+            49
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-02-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 291,
+          "latencyMs": [
+            86,
+            53,
+            50,
+            54,
+            49,
+            68
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-02-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 278,
+          "latencyMs": [
+            84,
+            49,
+            50,
+            52,
+            44,
+            47
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-02-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "seatsOfSameEmail": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 5
+          },
+          "messages": [
+            "409 already_signed_up_for_this_booking_error"
+          ],
+          "sendSpreadMs": 370,
+          "latencyMs": [
+            80,
+            142,
+            51,
+            50,
+            47,
+            46
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S17",
+      "title": "Hai event type khác độ dài cùng đặt đúng một giờ bắt đầu của cùng host",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-05-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 512,
+          "latencyMs": [
+            202,
+            38,
+            41,
+            39,
+            36,
+            39,
+            39,
+            38,
+            39,
+            41
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-05-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 419,
+          "latencyMs": [
+            95,
+            39,
+            40,
+            40,
+            43,
+            42,
+            39,
+            41,
+            41,
+            38
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-05-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 583,
+          "latencyMs": [
+            204,
+            43,
+            44,
+            48,
+            55,
+            44,
+            52,
+            48,
+            45,
+            43
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-05-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 628,
+          "latencyMs": [
+            102,
+            40,
+            63,
+            69,
+            163,
+            46,
+            51,
+            48,
+            46,
+            44
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-05-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 452,
+          "latencyMs": [
+            109,
+            44,
+            41,
+            40,
+            45,
+            45,
+            43,
+            47,
+            37,
+            44
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-05-29T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 550,
+          "latencyMs": [
+            215,
+            47,
+            41,
+            48,
+            40,
+            39,
+            40,
+            41,
+            41,
+            49
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-05-30T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 425,
+          "latencyMs": [
+            103,
+            37,
+            41,
+            45,
+            41,
+            37,
+            43,
+            39,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-05-31T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 592,
+          "latencyMs": [
+            220,
+            57,
+            55,
+            55,
+            46,
+            41,
+            40,
+            41,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-06-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 502,
+          "latencyMs": [
+            118,
+            42,
+            50,
+            55,
+            49,
+            54,
+            44,
+            45,
+            44,
+            43
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-06-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 9
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 566,
+          "latencyMs": [
+            203,
+            41,
+            43,
+            56,
+            47,
+            46,
+            45,
+            41,
+            44,
+            43
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S18",
+      "title": "Tải cao: 30 người cùng đặt đúng một slot",
+      "invariant": "I1 – không chồng giờ; I7 – không lỗi 5xx / hết kết nối khi tải cao",
+      "n": 30,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-09-01T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1406,
+          "latencyMs": [
+            109,
+            46,
+            49,
+            50,
+            47,
+            46,
+            50,
+            46,
+            42,
+            44,
+            42,
+            40,
+            42,
+            52,
+            44,
+            41,
+            47,
+            46,
+            46,
+            45,
+            42,
+            45,
+            52,
+            49,
+            46,
+            45,
+            50,
+            50,
+            53,
+            46
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-09-02T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1585,
+          "latencyMs": [
+            209,
+            49,
+            47,
+            41,
+            45,
+            50,
+            41,
+            42,
+            39,
+            44,
+            46,
+            47,
+            43,
+            42,
+            42,
+            44,
+            42,
+            36,
+            44,
+            52,
+            64,
+            157,
+            43,
+            44,
+            43,
+            42,
+            46,
+            49,
+            50,
+            46
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-09-03T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1401,
+          "latencyMs": [
+            114,
+            47,
+            46,
+            50,
+            48,
+            48,
+            48,
+            49,
+            47,
+            42,
+            45,
+            42,
+            44,
+            49,
+            45,
+            51,
+            41,
+            38,
+            41,
+            41,
+            48,
+            43,
+            48,
+            43,
+            45,
+            49,
+            54,
+            44,
+            52,
+            49
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-09-04T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1389,
+          "latencyMs": [
+            110,
+            45,
+            44,
+            50,
+            48,
+            44,
+            46,
+            47,
+            49,
+            51,
+            41,
+            39,
+            41,
+            42,
+            63,
+            47,
+            45,
+            44,
+            48,
+            44,
+            43,
+            42,
+            49,
+            39,
+            45,
+            49,
+            44,
+            46,
+            44,
+            40
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-09-05T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1345,
+          "latencyMs": [
+            110,
+            46,
+            42,
+            44,
+            44,
+            38,
+            42,
+            42,
+            41,
+            47,
+            45,
+            46,
+            46,
+            49,
+            47,
+            45,
+            46,
+            40,
+            48,
+            46,
+            49,
+            49,
+            44,
+            37,
+            40,
+            47,
+            43,
+            44,
+            40,
+            43
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-09-06T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1449,
+          "latencyMs": [
+            107,
+            39,
+            38,
+            42,
+            52,
+            40,
+            46,
+            45,
+            37,
+            39,
+            41,
+            37,
+            52,
+            44,
+            48,
+            43,
+            45,
+            45,
+            38,
+            43,
+            40,
+            41,
+            41,
+            41,
+            45,
+            54,
+            61,
+            163,
+            43,
+            47
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-09-07T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1360,
+          "latencyMs": [
+            101,
+            41,
+            37,
+            40,
+            50,
+            49,
+            54,
+            45,
+            44,
+            40,
+            48,
+            50,
+            46,
+            50,
+            41,
+            47,
+            45,
+            39,
+            40,
+            42,
+            42,
+            47,
+            40,
+            44,
+            47,
+            44,
+            49,
+            47,
+            52,
+            46
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-09-08T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1332,
+          "latencyMs": [
+            106,
+            43,
+            46,
+            50,
+            45,
+            41,
+            41,
+            41,
+            39,
+            47,
+            41,
+            45,
+            48,
+            40,
+            47,
+            43,
+            43,
+            43,
+            44,
+            45,
+            44,
+            45,
+            41,
+            39,
+            44,
+            45,
+            41,
+            46,
+            49,
+            40
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-09-09T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1306,
+          "latencyMs": [
+            126,
+            40,
+            41,
+            43,
+            47,
+            39,
+            41,
+            40,
+            37,
+            39,
+            43,
+            40,
+            50,
+            44,
+            44,
+            40,
+            44,
+            46,
+            42,
+            40,
+            38,
+            40,
+            43,
+            41,
+            41,
+            41,
+            39,
+            50,
+            45,
+            48
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-09-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 1,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 1,
+            "409": 29
+          },
+          "messages": [
+            "409 no_available_users_found_error"
+          ],
+          "sendSpreadMs": 1341,
+          "latencyMs": [
+            97,
+            39,
+            42,
+            41,
+            41,
+            39,
+            48,
+            42,
+            47,
+            43,
+            45,
+            39,
+            44,
+            48,
+            44,
+            44,
+            49,
+            42,
+            45,
+            49,
+            46,
+            45,
+            43,
+            39,
+            43,
+            47,
+            50,
+            52,
+            49,
+            47
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S19",
+      "title": "20 người đặt 20 slot khác nhau không chồng nhau cùng lúc (không được từ chối nhầm)",
+      "invariant": "I12 – slot độc lập không ảnh hưởng nhau: mọi request hợp lệ đều thành công",
+      "n": 20,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2031-12-10T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2170,
+          "latencyMs": [
+            120,
+            258,
+            111,
+            102,
+            104,
+            109,
+            108,
+            104,
+            111,
+            109,
+            104,
+            107,
+            101,
+            93,
+            97,
+            98,
+            105,
+            108,
+            120,
+            102
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2031-12-11T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1960,
+          "latencyMs": [
+            105,
+            102,
+            103,
+            111,
+            106,
+            100,
+            109,
+            107,
+            95,
+            101,
+            98,
+            104,
+            94,
+            98,
+            98,
+            104,
+            126,
+            95,
+            103,
+            95
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2031-12-12T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2142,
+          "latencyMs": [
+            95,
+            111,
+            103,
+            93,
+            115,
+            110,
+            96,
+            103,
+            109,
+            131,
+            225,
+            119,
+            109,
+            120,
+            96,
+            104,
+            99,
+            105,
+            99,
+            105
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2031-12-13T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1959,
+          "latencyMs": [
+            100,
+            94,
+            105,
+            111,
+            103,
+            107,
+            99,
+            91,
+            106,
+            105,
+            96,
+            130,
+            105,
+            102,
+            101,
+            96,
+            98,
+            102,
+            107,
+            103
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2031-12-14T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2131,
+          "latencyMs": [
+            103,
+            101,
+            123,
+            105,
+            112,
+            108,
+            99,
+            107,
+            101,
+            99,
+            109,
+            97,
+            99,
+            120,
+            102,
+            119,
+            108,
+            101,
+            218,
+            111
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2031-12-15T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2029,
+          "latencyMs": [
+            119,
+            110,
+            105,
+            100,
+            105,
+            110,
+            101,
+            106,
+            95,
+            105,
+            96,
+            111,
+            109,
+            115,
+            104,
+            108,
+            113,
+            108,
+            110,
+            99
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2031-12-16T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2047,
+          "latencyMs": [
+            112,
+            137,
+            96,
+            110,
+            99,
+            109,
+            152,
+            146,
+            104,
+            101,
+            99,
+            104,
+            93,
+            94,
+            93,
+            90,
+            114,
+            100,
+            93,
+            94
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2031-12-17T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1884,
+          "latencyMs": [
+            93,
+            87,
+            90,
+            91,
+            89,
+            94,
+            93,
+            215,
+            99,
+            99,
+            100,
+            92,
+            93,
+            89,
+            90,
+            92,
+            92,
+            93,
+            93,
+            95
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2031-12-18T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 1798,
+          "latencyMs": [
+            89,
+            91,
+            92,
+            90,
+            92,
+            90,
+            90,
+            92,
+            95,
+            105,
+            111,
+            93,
+            94,
+            95,
+            98,
+            91,
+            96,
+            97,
+            98,
+            137
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2031-12-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "success": 20,
+            "activeBookings": 20
+          },
+          "statusCounts": {
+            "200": 20
+          },
+          "messages": [],
+          "sendSpreadMs": 2046,
+          "latencyMs": [
+            131,
+            121,
+            111,
+            104,
+            94,
+            98,
+            98,
+            93,
+            93,
+            94,
+            100,
+            98,
+            98,
+            93,
+            94,
+            94,
+            114,
+            207,
+            111,
+            111
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S20",
+      "title": "Hủy booking cũ và đặt booking mới vào đúng slot đó cùng lúc",
+      "invariant": "I1 – host không có 2 booking active chồng giờ",
+      "n": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "slot": "2032-03-19T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 84,
+          "latencyMs": [
+            84,
+            96
+          ]
+        },
+        {
+          "round": 2,
+          "slot": "2032-03-20T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 96,
+          "latencyMs": [
+            96,
+            105
+          ]
+        },
+        {
+          "round": 3,
+          "slot": "2032-03-21T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 66,
+          "latencyMs": [
+            66,
+            94
+          ]
+        },
+        {
+          "round": 4,
+          "slot": "2032-03-22T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 90,
+          "latencyMs": [
+            90,
+            99
+          ]
+        },
+        {
+          "round": 5,
+          "slot": "2032-03-23T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 85,
+          "latencyMs": [
+            84,
+            96
+          ]
+        },
+        {
+          "round": 6,
+          "slot": "2032-03-24T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 87,
+          "latencyMs": [
+            87,
+            92
+          ]
+        },
+        {
+          "round": 7,
+          "slot": "2032-03-25T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 94,
+          "latencyMs": [
+            93,
+            94
+          ]
+        },
+        {
+          "round": 8,
+          "slot": "2032-03-26T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 92,
+          "latencyMs": [
+            92,
+            96
+          ]
+        },
+        {
+          "round": 9,
+          "slot": "2032-03-27T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 69,
+          "latencyMs": [
+            69,
+            94
+          ]
+        },
+        {
+          "round": 10,
+          "slot": "2032-03-28T09:00:00.000Z",
+          "pass": true,
+          "violations": [],
+          "observed": {
+            "cancel": 200,
+            "book": 200,
+            "activeBookings": 1
+          },
+          "statusCounts": {
+            "200": 2
+          },
+          "messages": [],
+          "sendSpreadMs": 79,
+          "latencyMs": [
+            79,
+            93
+          ]
+        }
+      ],
+      "failedRounds": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "finishedAt": "2026-10-21T11:23:19.639Z"
+}

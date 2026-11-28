@@ -1,0 +1,195 @@
+{
+  "options": {
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdErrTTY": false,
+    "testRunDurationMs": 1572.6924,
+    "isStdOutTTY": false
+  },
+  "metrics": {
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 1568.7798300000002,
+        "p(95)": 1570.4784650000001,
+        "max": 1572.1771,
+        "min": 1538.2044,
+        "avg": 1555.1907500000002,
+        "med": 1555.1907500000002
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 64.6717,
+        "avg": 81.65805,
+        "med": 81.65805,
+        "p(90)": 95.24713,
+        "p(95)": 96.945765,
+        "max": 98.6444
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 2,
+        "rate": 1.2717044986037955
+      }
+    },
+    "http_req_tls_handshaking": {
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 0,
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 779,
+        "rate": 495.3289022061784
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 10.7866,
+        "avg": 10.7866,
+        "med": 10.7866,
+        "p(90)": 10.7866,
+        "p(95)": 10.7866,
+        "max": 10.7866
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0.4063,
+        "min": 0,
+        "avg": 0.20315,
+        "med": 0.20315,
+        "p(90)": 0.36567,
+        "p(95)": 0.38598499999999997
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 2,
+        "min": 2,
+        "max": 2
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 64.6717,
+        "avg": 81.45490000000001,
+        "med": 81.45490000000001,
+        "p(90)": 94.88146,
+        "p(95)": 96.55978,
+        "max": 98.2381
+      }
+    },
+    "data_received": {
+      "values": {
+        "rate": 661.9221915232756,
+        "count": 1041
+      },
+      "type": "counter",
+      "contains": "data"
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 2,
+        "max": 2,
+        "value": 2
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 2,
+        "rate": 1.2717044986037955
+      }
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 2
+      },
+      "type": "rate"
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 95.24713,
+        "p(95)": 96.945765,
+        "max": 98.6444,
+        "min": 64.6717,
+        "avg": 81.65805,
+        "med": 81.65805
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 1.5705,
+        "p(90)": 1.5705,
+        "p(95)": 1.5705,
+        "max": 1.5705,
+        "min": 1.5705,
+        "avg": 1.5705
+      }
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": []
+  }
+}

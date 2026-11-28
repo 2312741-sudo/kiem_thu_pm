@@ -1,0 +1,195 @@
+{
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": []
+  },
+  "options": {
+    "noColor": false,
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ],
+    "summaryTimeUnit": ""
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 2145.5355
+  },
+  "metrics": {
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "med": 0
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 10,
+        "rate": 4.660841081399027
+      }
+    },
+    "iteration_duration": {
+      "contains": "time",
+      "values": {
+        "min": 2136.7047,
+        "avg": 2140.5803199999996,
+        "med": 2139.88035,
+        "p(90)": 2145.08289,
+        "p(95)": 2145.309195,
+        "max": 2145.5355
+      },
+      "type": "trend"
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 10,
+        "rate": 4.660841081399027
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 10,
+        "min": 10,
+        "max": 10
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0,
+        "min": 0,
+        "avg": 0,
+        "med": 0
+      }
+    },
+    "http_req_waiting": {
+      "values": {
+        "p(90)": 677.77221,
+        "p(95)": 678.217755,
+        "max": 678.6633,
+        "min": 669.2193,
+        "avg": 673.4451200000001,
+        "med": 672.7524000000001
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 10
+      }
+    },
+    "data_received": {
+      "contains": "data",
+      "values": {
+        "count": 19313,
+        "rate": 9001.48238050594
+      },
+      "type": "counter"
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 10.5874,
+        "min": 10.0604,
+        "avg": 10.5347,
+        "med": 10.5874,
+        "p(90)": 10.5874,
+        "p(95)": 10.5874
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 10,
+        "min": 10,
+        "max": 10
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.5242,
+        "avg": 0.5242000000000001,
+        "med": 0.5242,
+        "p(90)": 0.5242,
+        "p(95)": 0.5242,
+        "max": 0.5242
+      }
+    },
+    "http_req_duration": {
+      "values": {
+        "avg": 673.49384,
+        "med": 672.7524000000001,
+        "p(90)": 678.21069,
+        "p(95)": 678.436995,
+        "max": 678.6633,
+        "min": 669.2193
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0.04872,
+        "med": 0,
+        "p(90)": 0.048719999999999826,
+        "p(95)": 0.2679599999999995,
+        "max": 0.4872
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 669.2193,
+        "avg": 673.49384,
+        "med": 672.7524000000001,
+        "p(90)": 678.21069,
+        "p(95)": 678.436995,
+        "max": 678.6633
+      }
+    },
+    "data_sent": {
+      "values": {
+        "count": 3990,
+        "rate": 1859.6755914782116
+      },
+      "type": "counter",
+      "contains": "data"
+    }
+  }
+}

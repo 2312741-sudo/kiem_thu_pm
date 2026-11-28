@@ -1,0 +1,195 @@
+{
+  "root_group": {
+    "checks": [],
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": []
+  },
+  "options": {
+    "summaryTimeUnit": "",
+    "noColor": false,
+    "summaryTrendStats": [
+      "min",
+      "avg",
+      "med",
+      "p(90)",
+      "p(95)",
+      "max"
+    ]
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 1879.0511
+  },
+  "metrics": {
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 412.3666333333333,
+        "med": 412.49095,
+        "p(90)": 413.68415000000005,
+        "p(95)": 413.81192500000003,
+        "max": 413.9397,
+        "min": 410.6724
+      }
+    },
+    "http_req_failed": {
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 6
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 6,
+        "rate": 3.1931010284925194
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0.508,
+        "min": 0.508,
+        "avg": 0.508,
+        "med": 0.508,
+        "p(90)": 0.508,
+        "p(95)": 0.508
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0.3649,
+        "min": 0,
+        "avg": 0.060816666666666665,
+        "med": 0,
+        "p(90)": 0.18245,
+        "p(95)": 0.273675
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 11665,
+        "rate": 6207.920582894206
+      }
+    },
+    "http_req_blocked": {
+      "values": {
+        "min": 11.0535,
+        "avg": 11.0535,
+        "med": 11.0535,
+        "p(90)": 11.0535,
+        "p(95)": 11.0535,
+        "max": 11.0535
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 1879.0511,
+        "min": 1876.4356,
+        "avg": 1877.2590833333334,
+        "med": 1876.72855,
+        "p(90)": 1878.6131,
+        "p(95)": 1878.8320999999999
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "med": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "max": 0,
+        "min": 0
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 410.6724,
+        "avg": 412.42744999999996,
+        "med": 412.49095,
+        "p(90)": 413.8666,
+        "p(95)": 414.0856,
+        "max": 414.3046
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 414.3046,
+        "min": 410.6724,
+        "avg": 412.42744999999996,
+        "med": 412.49095,
+        "p(90)": 413.8666,
+        "p(95)": 414.0856
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 3.1931010284925194,
+        "count": 6
+      }
+    },
+    "vus": {
+      "values": {
+        "value": 6,
+        "min": 6,
+        "max": 6
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 2406,
+        "rate": 1280.4335124255003
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "max": 6,
+        "value": 6,
+        "min": 6
+      }
+    }
+  }
+}
