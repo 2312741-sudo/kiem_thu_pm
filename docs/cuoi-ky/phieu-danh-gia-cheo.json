@@ -1,0 +1,114 @@
+{
+  "nguon": "PHIEU_DANH_GIA_CHEO_Nhom14.xlsx",
+  "ngay": "29/11/2026",
+  "phieu": [
+    {
+      "nguoi_dien": "Nguyễn Thanh Tâm",
+      "phan_cong": "Cần sửa",
+      "viec_da_lam": "Dựng Cal.com v6.2.0, PostgreSQL, seed data và chạy bộ test chính thức trên macOS; bổ sung CI GitHub Actions, tổng hợp báo cáo cuối kỳ, merge PR và đóng gói gói nộp LMS.",
+      "danh_gia": [
+        {
+          "thanh_vien": "Nguyễn Thanh Tâm",
+          "pct": 35,
+          "nhan_xet": "Dựng môi trường Cal.com v6.2.0, chạy 20 test case trên macOS, cấu hình CI GitHub Actions, tổng hợp báo cáo và đóng gói gói nộp LMS (34/38 commit)."
+        },
+        {
+          "thanh_vien": "Võ Công Vinh",
+          "pct": 27,
+          "nhan_xet": "Đối chiếu toàn bộ 13 mục D1–D11, O1–O2 với mã nguồn Cal.com v6.2.0, sửa 5 chi tiết trong DEFECTS.md và dựng bộ 21 slide bảo vệ cuối kỳ."
+        },
+        {
+          "thanh_vien": "Nguyễn Đức Tín",
+          "pct": 18,
+          "nhan_xet": "Rà soát đối chiếu 20 test case với 20 scenario trong mã nguồn bộ kiểm thử K15 (ra-soat-testcase.md) và đề xuất 8 nhóm bổ sung assertion."
+        },
+        {
+          "thanh_vien": "Ngô Quốc Trường Vĩ",
+          "pct": 20,
+          "nhan_xet": "Chạy kiểm chứng toàn bộ 20 test case trên máy Windows 11 (khớp 20/20 với macOS) và đưa đủ 602 file kết quả raw lên kho."
+        }
+      ]
+    },
+    {
+      "nguoi_dien": "Võ Công Vinh",
+      "phan_cong": "Đúng",
+      "viec_da_lam": null,
+      "danh_gia": [
+        {
+          "thanh_vien": "Nguyễn Thanh Tâm",
+          "pct": 38,
+          "nhan_xet": "Dựng toàn bộ môi trường Cal.com/PostgreSQL, chạy test chính thức trên macOS, duy trì kho Git (34/38 commit), hoàn thiện báo cáo và đóng gói nộp LMS."
+        },
+        {
+          "thanh_vien": "Võ Công Vinh",
+          "pct": 25,
+          "nhan_xet": "Đối chiếu nguyên nhân gốc D1–D11 và O1–O2 trực tiếp trên mã Cal.com v6.2.0, cập nhật DEFECTS.md và xây dựng 21 slide bảo vệ cuối kỳ."
+        },
+        {
+          "thanh_vien": "Nguyễn Đức Tín",
+          "pct": 17,
+          "nhan_xet": "Thực hiện rà soát 20 test case so với kịch bản kiểm thử trong mã nguồn, chỉ ra 17/20 mục cần siết chặt assertion (chưa kịp sửa mã test)."
+        },
+        {
+          "thanh_vien": "Ngô Quốc Trường Vĩ",
+          "pct": 20,
+          "nhan_xet": "Chạy lại đủ 20 test case trên Windows 11 xác nhận khớp 20/20 với macOS và bổ sung đầy đủ thư mục kết quả raw cùng summary.json."
+        }
+      ]
+    },
+    {
+      "nguoi_dien": "Nguyễn Đức Tín",
+      "phan_cong": "Cần sửa",
+      "viec_da_lam": "Tham gia rà soát đối chiếu 20 test case với 20 scenario trong mã nguồn bộ kiểm thử K15 (docs/xac-nhan/ra-soat-testcase.md) và đề xuất bổ sung assertion; chưa trực tiếp sửa mã test và chạy lại.",
+      "danh_gia": [
+        {
+          "thanh_vien": "Nguyễn Thanh Tâm",
+          "pct": 35,
+          "nhan_xet": "Dựng Cal.com v6.2.0 và CSDL, triển khai và chạy bộ 20 test case trên macOS, thiết lập CI, tổng hợp báo cáo cuối kỳ và gói nộp LMS."
+        },
+        {
+          "thanh_vien": "Võ Công Vinh",
+          "pct": 26,
+          "nhan_xet": "Đọc mã Cal.com v6.2.0 đối chiếu 13 lỗi/quan sát trong DEFECTS.md, chỉnh sửa 5 điểm lệch và hoàn thiện bộ slide bảo vệ 21 trang."
+        },
+        {
+          "thanh_vien": "Nguyễn Đức Tín",
+          "pct": 19,
+          "nhan_xet": "Đối chiếu đặc tả 20 test case (TC-01 đến TC-20) với mã nguồn bộ kiểm thử K15, phân loại 3 khớp, 17 khớp một phần và lập danh sách cần bổ sung assertion."
+        },
+        {
+          "thanh_vien": "Ngô Quốc Trường Vĩ",
+          "pct": 20,
+          "nhan_xet": "Thực thi lại đủ 20 test case trên máy Windows 11 để kiểm chứng chéo với macOS và commit toàn bộ 602 file log/summary raw."
+        }
+      ]
+    },
+    {
+      "nguoi_dien": "Ngô Quốc Trường Vĩ",
+      "phan_cong": "Cần sửa",
+      "viec_da_lam": "Chạy kiểm chứng toàn bộ 20 test case trên máy Windows 11 (khớp 20/20 với macOS), ghi nhận REPORT.md và đẩy đủ 602 file kết quả raw lên kho; không trực tiếp dựng slide bảo vệ cuối kỳ.",
+      "danh_gia": [
+        {
+          "thanh_vien": "Nguyễn Thanh Tâm",
+          "pct": 36,
+          "nhan_xet": "Phụ trách môi trường macOS/PostgreSQL, mở rộng và chạy 20 test case, dựng CI GitHub Actions, viết báo cáo cuối kỳ và đóng gói file nộp LMS."
+        },
+        {
+          "thanh_vien": "Võ Công Vinh",
+          "pct": 26,
+          "nhan_xet": "Kiểm chứng nguyên nhân gốc D1–D11 trên mã nguồn Cal.com v6.2.0, sửa 5 chi tiết trong DEFECTS.md và làm trọn bộ 21 slide thuyết trình cuối kỳ."
+        },
+        {
+          "thanh_vien": "Nguyễn Đức Tín",
+          "pct": 18,
+          "nhan_xet": "Rà soát 20 test case so với scenarios.mjs trong ra-soat-testcase.md và chỉ ra 8 nhóm assertion cần hoàn thiện thêm."
+        },
+        {
+          "thanh_vien": "Ngô Quốc Trường Vĩ",
+          "pct": 20,
+          "nhan_xet": "Chạy lặp 20 test case ở hai chế độ race và tuần tự trên Windows 11 (khớp 20/20 với macOS) và nộp đầy đủ 602 file raw kèm REPORT.md."
+        }
+      ]
+    }
+  ]
+}

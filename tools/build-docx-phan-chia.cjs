@@ -37,8 +37,9 @@ function table(rows, widths, { size = 22, minH } = {}) {
 }
 const gap = () => new Paragraph({ spacing: { after: 60 }, children: [] });
 
-// ----- dữ liệu thật từ Git
-const lines = execSync("git log --format=%an%x09%ad --date=short", { cwd: root, encoding: "utf8" }).trim().split("\n");
+// ----- dữ liệu thật từ Git (đo tại GIT_STAT_REV, mặc định HEAD)
+const rev = process.env.GIT_STAT_REV || "HEAD";
+const lines = execSync("git log --format=%an%x09%ad --date=short " + rev, { cwd: root, encoding: "utf8" }).trim().split("\n");
 const by = new Map();
 for (const l of lines) {
   const [a, d] = l.split("\t");
@@ -48,68 +49,59 @@ for (const l of lines) {
 }
 const gitRows = [["Tài khoản Git", "Số commit", "Tỉ lệ", "Commit đầu", "Commit cuối"]];
 for (const [a, e] of [...by.entries()].sort((x, y) => y[1].n - x[1].n)) gitRows.push([a, String(e.n), `${Math.round((100 * e.n) / lines.length)}%`, e.first, e.last]);
-const sha = execSync("git rev-parse --short HEAD", { cwd: root, encoding: "utf8" }).trim();
+const sha = execSync("git rev-parse --short " + rev, { cwd: root, encoding: "utf8" }).trim();
 
-const members = [
-  ["Nguyễn Thanh Tâm", "2312741"], ["Võ Công Vinh", "2312800"], ["Nguyễn Đức Tín", "2312774"], ["Ngô Quốc Trường Vĩ", "2312796"],
-];
+// ----- phiếu đánh giá chéo (chép từ PHIEU_DANH_GIA_CHEO_Nhom14.xlsx)
+const pv = JSON.parse(fs.readFileSync(path.join(root, "docs", "cuoi-ky", "phieu-danh-gia-cheo.json"), "utf8"));
+const names = pv.phieu[0].danh_gia.map((d) => d.thanh_vien);
+const short = (n) => n.split(" ").pop();
+const avg = names.map((_, i) => pv.phieu.reduce((s, p) => s + p.danh_gia[i].pct, 0) / pv.phieu.length);
+const fmt = (x) => (Number.isInteger(x) ? String(x) : x.toFixed(1).replace(".", ",")) + "%";
 
 const c = [];
 c.push(center("TRƯỜNG ĐẠI HỌC ĐÀ LẠT · KHOA CÔNG NGHỆ THÔNG TIN", { bold: true }));
 c.push(center("MÔN KIỂM THỬ PHẦN MỀM · GIẢNG VIÊN NGUYỄN THẾ LÂM", { after: 160 }));
 c.push(center("BẢN PHÂN CHIA CÔNG VIỆC VÀ ĐÓNG GÓP CỦA TỪNG THÀNH VIÊN", { bold: true, size: 30 }));
-c.push(center("(kèm mẫu đánh giá chéo – peer review)", { after: 60 }));
+c.push(center("(qua đánh giá chéo – peer review)", { after: 60 }));
 c.push(center("Nhóm 14 · Đề tài R05-K15: kiểm thử race condition cho Cal.com v6.2.0", { bold: true, after: 200 }));
 
 c.push(H("1. Thông tin nhóm"));
 c.push(table([["Họ tên", "MSSV", "Vai trò trong nhóm"],
-  ["Nguyễn Thanh Tâm", "2312741", "Môi trường và DevOps"],
+  ["Nguyễn Thanh Tâm", "2312741", "Môi trường, bộ test, báo cáo"],
   ["Võ Công Vinh", "2312800", "Phân tích hệ thống"],
-  ["Nguyễn Đức Tín", "2312774", "Tác giả test"],
-  ["Ngô Quốc Trường Vĩ", "2312796", "Chạy test và báo cáo"]], [4, 2, 4]));
+  ["Nguyễn Đức Tín", "2312774", "Rà soát test case"],
+  ["Ngô Quốc Trường Vĩ", "2312796", "Chạy test trên Windows"]], [4, 2, 4]));
 c.push(gap());
-c.push(P("Kho mã nguồn: https://github.com/2312741-sudo/kiem_thu_pm (bản nộp tại commit " + sha + "). Hệ thống được kiểm thử: Cal.com v6.2.0, commit 1c193cca8682b33b9866c792186033f7ef886682. Kỹ thuật: kiểm thử đồng thời (race condition) bằng k6 và kiểm tra dữ liệu trong PostgreSQL."));
-c.push(P([run("Lưu ý: ", { bold: true }), run("phân vai dưới đây theo thỏa thuận ban đầu của nhóm. Mỗi thành viên đọc, xác nhận hoặc sửa phần của mình trước khi nộp; chữ ký ở cuối thể hiện sự xác nhận đó.")]));
+c.push(P("Kho mã nguồn: https://github.com/2312741-sudo/kiem_thu_pm. Hệ thống được kiểm thử: Cal.com v6.2.0, commit 1c193cca8682b33b9866c792186033f7ef886682. Kỹ thuật: kiểm thử đồng thời (race condition) bằng k6 và kiểm tra dữ liệu trong PostgreSQL."));
 
 c.push(H("2. Phân chia công việc và sản phẩm"));
+c.push(P("Phân công dưới đây là việc thực tế mỗi người đã làm, theo phần tự xác nhận trong phiếu đánh giá chéo ngày " + pv.ngay + ". Ba thành viên đã sửa lại phân công ban đầu của nhóm (cột cuối)."));
 c.push(table([
-  ["Thành viên", "Công việc phụ trách", "Sản phẩm (trong kho)", "Phần đề bài"],
-  ["Nguyễn Thanh Tâm", "Dựng Cal.com và cơ sở dữ liệu, seed data; ghim phiên bản; chạy bộ test chính thức trên máy macOS", "README.md, docs/evidence/smoke-test.txt, race-tests/results/giua-ky-20-race và giua-ky-20-sequential", "C, H"],
-  ["Võ Công Vinh", "Đọc mã, vẽ kiến trúc và luồng dữ liệu; phân tích nguyên nhân gốc D1 đến D11; thí nghiệm khắc phục", "docs/diagrams/kien-truc.md, docs/DEFECTS.md, race-tests/experiments/", "A, B, G (nguyên nhân)"],
-  ["Nguyễn Đức Tín", "Thiết kế 12 invariant và 20 test case; viết bộ test (k6, Node.js, SQL)", "race-tests/src, k6/race.js, fixtures/fixtures.sql, repro/", "D, E, F"],
-  ["Ngô Quốc Trường Vĩ", "Chạy test trên máy Windows; ghi kết quả; viết báo cáo, slide, hướng dẫn", "race-tests/results/windows-race và windows-20-race, báo cáo, slide, docs/HUONG_DAN_*", "G (kết quả), báo cáo"],
-], [2.4, 4.4, 4.6, 1.6], { size: 21 }));
-c.push(gap());
-c.push(P("Bằng chứng đối chiếu được ngoài Git: kết quả chạy trên máy Windows (ảnh chụp Terminal và REPORT.md) do Ngô Quốc Trường Vĩ thực hiện; bảng công việc GitHub Projects (18 thẻ, chưa gán người phụ trách); các tệp trong kho ghi ở cột sản phẩm."));
+  ["Thành viên", "Công việc thực tế", "Sản phẩm (trong kho)", "Phân công ban đầu"],
+  ["Nguyễn Thanh Tâm", "Dựng Cal.com, CSDL, seed data; ghim phiên bản; mở rộng và chạy bộ 20 test case trên macOS; CI GitHub Actions; tổng hợp báo cáo cuối kỳ, merge PR, đóng gói bài nộp", "README.md, race-tests/, race-tests/results/giua-ky-20-*, .github/workflows/, docs/cuoi-ky/", "Đã sửa (bổ sung CI, báo cáo, đóng gói)"],
+  ["Võ Công Vinh", "Đọc mã, vẽ kiến trúc và luồng dữ liệu; phân tích và đối chiếu nguyên nhân gốc D1–D11, O1–O2 với mã Cal.com v6.2.0, sửa 5 chi tiết trong DEFECTS.md; thí nghiệm khắc phục; bộ slide bảo vệ 21 trang", "docs/diagrams/kien-truc.md, docs/DEFECTS.md, docs/xac-nhan/doi-chieu-ma-nguon.md, docs/cuoi-ky/THUYET_TRINH_CUOI_KY_R05-K15.pptx", "Đúng"],
+  ["Nguyễn Đức Tín", "Rà soát đối chiếu 20 test case với 20 scenario trong mã nguồn bộ test K15; đề xuất bổ sung assertion (chưa trực tiếp sửa mã test và chạy lại)", "docs/xac-nhan/ra-soat-testcase.md", "Đã sửa (không phải tác giả bộ test)"],
+  ["Ngô Quốc Trường Vĩ", "Chạy lại toàn bộ 20 test case trên máy Windows 11 ở hai chế độ (khớp 20/20 với macOS); ghi REPORT.md; đưa 602 tệp kết quả gốc lên kho (không trực tiếp làm slide bảo vệ)", "race-tests/results/windows-20-race, windows-20-sequential", "Đã sửa (không làm slide, báo cáo)"],
+], [2.4, 5, 3.6, 2], { size: 21 }));
 
-c.push(H("3. Lịch sử Git (đo từ git log tại thời điểm lập bản này)"));
+c.push(H("3. Đóng góp qua đánh giá chéo (peer review)"));
+c.push(P("Mỗi thành viên điền một phiếu: chia 100% đóng góp cho cả bốn người (tính cả mình) và nhận xét việc cụ thể từng người đã làm. Các phiếu được tổng hợp vào tệp " + pv.nguon + " (nộp kèm) ngày " + pv.ngay + "; số liệu dưới đây chép nguyên từ các phiếu."));
+c.push(table([
+  ["Người được đánh giá", ...pv.phieu.map((p) => "Phiếu " + short(p.nguoi_dien)), "Trung bình"],
+  ...names.map((n, i) => [n, ...pv.phieu.map((p) => p.danh_gia[i].pct + "%"), fmt(avg[i])]),
+  ["Tổng", ...pv.phieu.map((p) => p.danh_gia.reduce((s, d) => s + d.pct, 0) + "%"), fmt(avg.reduce((a, b) => a + b, 0))],
+], [3.6, 1.6, 1.6, 1.6, 1.6, 2]));
+c.push(gap());
+c.push(P("Nhận xét của các thành viên về nhau (nguyên văn từ phiếu):"));
+names.forEach((n, i) => {
+  c.push(new Paragraph({ spacing: { before: 120, after: 60 }, keepNext: true, children: [run(n + " – trung bình " + fmt(avg[i]), { bold: true })] }));
+  c.push(table([["Người nhận xét", "%", "Nhận xét"], ...pv.phieu.map((p) => [p.nguoi_dien + (p.nguoi_dien === n ? " (tự đánh giá)" : ""), p.danh_gia[i].pct + "%", p.danh_gia[i].nhan_xet])], [3, 1, 8.4], { size: 21 }));
+});
+
+c.push(H("4. Lịch sử Git (đo từ git log tại commit " + sha + " của nhánh main)"));
 c.push(table(gitRows, [4, 1.8, 1.6, 2.6, 2.6], { size: 22 }));
 c.push(gap());
-c.push(P(`Kho có ${lines.length} commit, ${by.size === 1 ? "tất cả thuộc về một tài khoản" : "thuộc " + by.size + " tài khoản"}. Nhóm ghi nhận rõ điều này: số commit hiện không phản ánh đóng góp của từng người, nên không dùng làm căn cứ đánh giá. Đóng góp của từng thành viên được thể hiện ở mục 2 và ở phần đánh giá chéo bên dưới.`));
-
-c.push(H("4. Thời gian làm việc"));
-c.push(P("Nhóm chưa theo dõi giờ làm trong suốt đề tài. Ước lượng chung của cả nhóm là 34 đến 46 giờ (chưa gồm đợt mở rộng lên 20 test case); đây là ước lượng, không phải số đo. Mỗi thành viên tự ghi số giờ thực tế theo trí nhớ vào cột dưới đây."));
-c.push(table([["Thành viên", "Giờ tự ghi (tổng)", "Ghi chú"], ...members.map(([n]) => [n, "", ""])], [4, 2.4, 5], { minH: 520 }));
-
-c.push(new Paragraph({ children: [new PageBreak()] }));
-c.push(H("5. Đánh giá chéo (peer review)"));
-c.push(P("Mỗi thành viên điền một phiếu (mẫu bên dưới, sao ra 4 bản) cho cả ba bạn còn lại và cho chính mình. Điểm theo thang 1 đến 5 (1: rất thấp, 5: rất tốt). Cột “% đóng góp” là phần trăm đóng góp theo đánh giá của người điền, tổng các thành viên bằng 100%."));
-c.push(P("Tiêu chí: (a) hoàn thành phần việc được giao; (b) chất lượng sản phẩm; (c) chủ động, đúng hạn; (d) phối hợp với nhóm và hiểu nội dung chung."));
-c.push(P([run("Phiếu của: ", { bold: true }), run("……………………………………   MSSV: ……………   Ngày: ……………")]));
-c.push(table([
-  ["Người được đánh giá", "(a)", "(b)", "(c)", "(d)", "% đóng góp", "Nhận xét ngắn (nêu việc cụ thể)"],
-  ...members.map(([n]) => [n, "", "", "", "", "", ""]),
-], [3.2, 0.8, 0.8, 0.8, 0.8, 1.4, 4.4], { minH: 640 }));
-c.push(gap());
-c.push(P("Bảng tổng hợp (người phụ trách điền sau khi thu đủ phiếu; chưa có số liệu tại thời điểm lập bản này):"));
-c.push(table([
-  ["Thành viên", "Điểm trung bình (a–d)", "% đóng góp trung bình", "Ghi chú"],
-  ...members.map(([n]) => [n, "", "", ""]),
-], [4, 2.6, 2.6, 3.2], { minH: 520 }));
-
-c.push(H("6. Xác nhận của các thành viên"));
-c.push(P("Chúng tôi xác nhận phần phân công ở mục 2 phản ánh đúng công việc mỗi người đã làm (hoặc đã ghi chỉnh sửa bên cạnh)."));
-c.push(table([["Thành viên", "Ý kiến chỉnh sửa (nếu có)", "Chữ ký"], ...members.map(([n]) => [n, "", ""])], [3.6, 5.2, 2.4], { minH: 620 }));
+c.push(P(`Tại commit ${sha}, kho có ${lines.length} commit, ${by.size === 1 ? "tất cả thuộc về một tài khoản" : "thuộc " + by.size + " tài khoản"}. Phần lớn commit thuộc tài khoản của Nguyễn Thanh Tâm (người dựng môi trường và giữ kho); số commit không phản ánh đầy đủ đóng góp của từng người nên nhóm không dùng làm căn cứ đánh giá. Đóng góp được thể hiện ở mục 2 và mục 3.`));
 
 const doc = new Document({
   creator: "Nhóm 14 R05-K15", title: "Bản phân chia công việc và đánh giá chéo – R05-K15",

@@ -501,12 +501,12 @@ const add = (master, section) => {
   s.addText("Nhiệm vụ và đóng góp của từng thành viên", { placeholder: "title" });
   tbl(s, [
     ["Thành viên", "Vai trò", "Nhiệm vụ đã thực hiện", "Sản phẩm"],
-    ["Nguyễn Thanh Tâm · 2312741", "Môi trường, DevOps", "Dựng Cal.com, CSDL, seed data; ghim phiên bản; chạy test trên macOS", "README, kết quả chạy chính thức"],
-    ["Võ Công Vinh · 2312800", "Phân tích hệ thống", "Đọc mã, vẽ kiến trúc, luồng dữ liệu; phân tích nguyên nhân gốc", "Sơ đồ, DEFECTS.md, thí nghiệm khắc phục"],
-    ["Nguyễn Đức Tín · 2312774", "Tác giả test", "Thiết kế invariant và test case; viết bộ test (k6, Node.js, SQL)", "race-tests/, đặc tả test case"],
-    ["Ngô Quốc Trường Vĩ · 2312796", "Chạy test, báo cáo", "Chạy test, ghi kết quả; chạy lại trên Windows; báo cáo, slide", "windows-race, báo cáo, slide"],
+    ["Nguyễn Thanh Tâm · 2312741", "Môi trường, bộ test, báo cáo", "Dựng Cal.com, CSDL, seed data; mở rộng và chạy 20 test case trên macOS; CI; báo cáo, đóng gói", "README, race-tests/, kết quả chính thức, báo cáo"],
+    ["Võ Công Vinh · 2312800", "Phân tích hệ thống", "Đọc mã, vẽ kiến trúc; phân tích và đối chiếu nguyên nhân gốc với mã nguồn; slide bảo vệ", "Sơ đồ, DEFECTS.md, đối chiếu mã nguồn, slide"],
+    ["Nguyễn Đức Tín · 2312774", "Rà soát test case", "Rà soát 20 test case so với mã bộ test; đề xuất bổ sung assertion", "ra-soat-testcase.md"],
+    ["Ngô Quốc Trường Vĩ · 2312796", "Chạy test trên Windows", "Chạy lại 20 test case trên Windows 11, hai chế độ; ghi kết quả gốc", "windows-20-race, windows-20-sequential"],
   ], { y: 1.85, colW: [3.1, 2.1, 4.6, W - 9.8], fontSize: 14, rowH: 0.75 });
-  s.addText("Quản lý công việc: bảng GitHub Projects (18 thẻ, 3 cột), mã nguồn trên GitHub. Đóng góp được đánh giá chéo (peer review) trong bản phân chia công việc nộp kèm báo cáo.", { x: M, y: 5.9, w: W, h: 0.8, fontFace: BODY, fontSize: 15, color: MUTED, margin: 0, valign: "top", isTextBox: true });
+  s.addText("Đóng góp theo phiếu đánh giá chéo (29/11): Tâm 36%, Vinh 26%, Tín 18%, Vĩ 20%. Quản lý công việc: GitHub Projects (18 thẻ), mã nguồn trên GitHub.", { x: M, y: 5.9, w: W, h: 0.8, fontFace: BODY, fontSize: 15, color: MUTED, margin: 0, valign: "top", isTextBox: true });
   footer(s, "Chi tiết: báo cáo mục 4.6 · github.com/users/2312741-sudo/projects/1");
   s.addNotes("Mỗi thành viên có vai trò và nhiệm vụ riêng, theo phân công của nhóm. Công việc được theo dõi trên bảng GitHub Projects. Phần trình bày lịch sử công việc và commit Git: mở kho GitHub và bảng Projects trực tiếp khi bảo vệ. Đóng góp từng người được đánh giá chéo trong bản phân chia công việc nộp kèm.");
 }
