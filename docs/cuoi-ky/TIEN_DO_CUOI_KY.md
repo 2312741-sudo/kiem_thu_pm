@@ -1,4 +1,18 @@
-# Tiến độ cuối kỳ – R05-K15 (lập ngày 24/11/2026)
+# Tiến độ cuối kỳ – R05-K15 (lập ngày 24/11/2026, cập nhật 29/11/2026)
+
+## Cập nhật 29/11
+
+| Việc | Trạng thái |
+|---|---|
+| Slide bảo vệ cuối kỳ (21 slide) | Xong, Vinh: `docs/cuoi-ky/THUYET_TRINH_CUOI_KY_R05-K15.pptx` |
+| Đối chiếu nguyên nhân gốc D1–D11 với mã Cal.com v6.2.0 | Xong, Vinh: `docs/xac-nhan/doi-chieu-ma-nguon.md` (13/13 khớp, sửa 5 chi tiết nhỏ trong `DEFECTS.md`) |
+| Kết quả Windows bản gốc (raw) | Xong, Vĩ |
+| Rà soát 20 test case so với mã nguồn bộ test | Xong, Tín: `docs/xac-nhan/ra-soat-testcase.md` (3/20 khớp, 17/20 khớp một phần, đề xuất làm chặt assertion; chưa sửa mã test) |
+| Số liệu Git trong báo cáo (Bảng 51) và bản phân chia (mục 3) | Đã cập nhật theo `git log` tại commit `eb4fd35` của main: 38 commit, 4 tài khoản (2312741-sudo 34, 2312800-vinh 2, nguyenductin638 1, 2312796-NgoQuocTruongVi 1) |
+| Gói zip `Nhom14_R05-K15_CuoiKy.zip` | Đã tạo lại, có thêm `docs/xac-nhan/` (bản đối chiếu của Vinh và rà soát của Tín) |
+| **Peer review, giờ làm, chữ ký (bản phân chia mục 4–6)** | **Vẫn trống, các thành viên phải tự điền** |
+
+Ghi chú kỹ thuật: PDF báo cáo vẫn là bản xuất từ Word ngày 24/11, chỉ thay trang 56–57 (Bảng 51 và đoạn văn sau) bằng `tools/patch-bang-git-bao-cao.py`; số trang và mục lục không đổi. Các chỉnh sửa nhỏ trong `DEFECTS.md` ngày 28/11 chưa đưa vào PDF (kết luận không đổi). File Word đã dựng lại từ `tools/build-docx-cuoi-ky.cjs`. Bản phân chia xuất PDF bằng LibreOffice (`tools/docx-to-pdf-libreoffice.py`).
 
 **Hạn nộp:** trước 23:59 ngày **29/11/2026**, nộp qua LMS, file nén ghi rõ tên nhóm (email thầy ngày 21/11).
 **Danh mục file thầy yêu cầu:** (1) báo cáo cuối kỳ (mục A, phần 6 của đề bài); (2) bản phân chia công việc và đóng góp của từng cá nhân thông qua peer review. Ngoài ra, lịch sử công việc và commit Git phải cho thấy sự tham gia đều đặn của các thành viên và được trình bày trong buổi bảo vệ.

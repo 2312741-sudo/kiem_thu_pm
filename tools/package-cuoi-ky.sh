@@ -14,6 +14,7 @@ done
 cp README.md "$TMP/3_Ma_nguon_kiem_thu/"
 cp docs/DEFECTS.md docs/DANH_GIA_RUI_RO.md docs/QUY_TRINH_TEST.md docs/MINH_CHUNG_LOI.md docs/HUONG_DAN_CHAY_LAI_WINDOWS.md docs/KET_QUA_TEST_GIUA_KY.md "$TMP/4_Tai_lieu_ho_tro/"
 cp -R docs/evidence "$TMP/4_Tai_lieu_ho_tro/evidence"
+cp -R docs/xac-nhan "$TMP/4_Tai_lieu_ho_tro/xac-nhan"
 SHA=$(git rev-parse --short HEAD)
 cat > "$TMP/README_NOP_BAI.txt" <<TXT
 NHOM 14 - DE TAI R05-K15 - KIEM THU RACE CONDITION CHO CAL.COM v6.2.0
