@@ -1,14 +1,16 @@
 # Thay Bảng 51 (trang 56) và đoạn văn sau nó (đầu trang 57) bằng số liệu Git hiện tại; giữ nguyên các trang khác.
-# Chạy: python3 tools/patch-bang-git-bao-cao.py <pdf gốc từ Word> <pdf ra> <thư mục kho>   (cần: pip install pymupdf)
+# Chạy: python3 tools/patch-bang-git-bao-cao.py <pdf gốc từ Word> <pdf ra> <thư mục kho> [commit đo, mặc định HEAD]   (cần: pip install pymupdf)
 import sys, subprocess, pymupdf
 src_path, out_path, repo = sys.argv[1:4]
-lines = subprocess.check_output(["git","log","--format=%an%x09%ad","--date=short"], cwd=repo, text=True).strip().split("\n")
+rev = sys.argv[4] if len(sys.argv) > 4 else "HEAD"
+short = subprocess.check_output(["git","rev-parse","--short",rev], cwd=repo, text=True).strip()
+lines = subprocess.check_output(["git","log","--format=%an%x09%ad","--date=short",rev], cwd=repo, text=True).strip().split("\n")
 by = {}
 for l in lines:
     a, d = l.split("\t"); e = by.setdefault(a, [0, d, d]); e[0] += 1; e[1] = min(e[1], d); e[2] = max(e[2], d)
 rows = sorted(by.items(), key=lambda x: -x[1][0])
 total = len(lines)
-para = (f"Kho có {total} commit, thuộc {len(by)} tài khoản (Bảng 51). Giảng viên yêu cầu lịch sử Git thể hiện sự tham gia của các thành viên; "
+para = (f"Tại commit {short} của nhánh main, kho có {total} commit, thuộc {len(by)} tài khoản (Bảng 51). Giảng viên yêu cầu lịch sử Git thể hiện sự tham gia của các thành viên; "
         "vì lịch sử hiện chưa phản ánh đóng góp của từng người, nhóm ghi nhận đóng góp bằng bản phân chia công việc và đánh giá chéo (peer review) "
         "nộp kèm theo, và sẽ trình bày trong buổi bảo vệ. Báo cáo này không suy diễn đóng góp từ số commit.")
 SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
