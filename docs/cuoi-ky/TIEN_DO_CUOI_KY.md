@@ -10,7 +10,8 @@
 | Rà soát 20 test case so với mã nguồn bộ test | Xong, Tín: `docs/xac-nhan/ra-soat-testcase.md` (3/20 khớp, 17/20 khớp một phần, đề xuất làm chặt assertion; chưa sửa mã test) |
 | Số liệu Git trong báo cáo (Bảng 51) và bản phân chia (mục 3) | Đã cập nhật theo `git log` tại commit `eb4fd35` của main: 38 commit, 4 tài khoản (2312741-sudo 34, 2312800-vinh 2, nguyenductin638 1, 2312796-NgoQuocTruongVi 1) |
 | Gói zip `Nhom14_R05-K15_CuoiKy.zip` | Đã tạo lại, có thêm `docs/xac-nhan/` (bản đối chiếu của Vinh và rà soát của Tín) |
-| **Peer review, giờ làm, chữ ký (bản phân chia mục 4–6)** | **Vẫn trống, các thành viên phải tự điền** |
+| Đánh giá chéo (peer review) | Xong: 4 phiếu trong `PHIEU_DANH_GIA_CHEO_Nhom14.xlsx`; % đóng góp trung bình Tâm 36%, Vinh 26%, Tín 18%, Vĩ 20%. Bản phân chia đã rút gọn (bỏ số giờ, chữ ký, thang 1–5 vì đề bài không yêu cầu) |
+| Sửa phân công theo phiếu | Tín: rà soát test case (không phải tác giả bộ test); Vĩ: chạy lại trên Windows (không làm slide, báo cáo); Tâm: thêm bộ test, CI, báo cáo, đóng gói. Đã sửa Bảng 45, 50, 53 của báo cáo, bản phân chia và slide 20 |
 
 Ghi chú kỹ thuật: PDF báo cáo vẫn là bản xuất từ Word ngày 24/11, chỉ thay trang 56–57 (Bảng 51 và đoạn văn sau) bằng `tools/patch-bang-git-bao-cao.py`; số trang và mục lục không đổi. Các chỉnh sửa nhỏ trong `DEFECTS.md` ngày 28/11 chưa đưa vào PDF (kết luận không đổi). File Word đã dựng lại từ `tools/build-docx-cuoi-ky.cjs`. Bản phân chia xuất PDF bằng LibreOffice (`tools/docx-to-pdf-libreoffice.py`).
 

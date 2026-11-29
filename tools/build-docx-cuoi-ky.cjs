@@ -703,8 +703,8 @@ function buildBody() {
     ["Hạng mục", "Người phụ trách", "Ước lượng (giờ)"],
     ["Dựng Cal.com, seed data, chạy 3 luồng nghiệp vụ", "Nguyễn Thanh Tâm", "6 đến 8"],
     ["Đọc mã, vẽ kiến trúc, phân tích nguyên nhân gốc", "Võ Công Vinh", "6 đến 8"],
-    ["Thiết kế test case, viết bộ test", "Nguyễn Đức Tín", "10 đến 14"],
-    ["Chạy test, ghi kết quả, báo cáo, slide", "Ngô Quốc Trường Vĩ", "12 đến 16"],
+    ["Thiết kế test case, viết bộ test", "Nguyễn Thanh Tâm", "10 đến 14"],
+    ["Chạy test, ghi kết quả, báo cáo, slide", "Vĩ, Tâm, Vinh", "12 đến 16"],
     ["**Tổng**", "", "**34 đến 46 (khoảng 9 đến 12 giờ mỗi người)**"],
   ], [6, 3.4, 3], "Ước lượng nhân lực (chưa phải số giờ thực tế)", { center: [2], key: "nhan-luc" }));
 
@@ -803,19 +803,21 @@ function buildBody() {
   body.push(H2("4.6. Quản lý dự án, nhiệm vụ và đóng góp của từng thành viên"));
   body.push(P("Mã nguồn bộ test và tài liệu được quản lý trên GitHub (kho `2312741-sudo/kiem_thu_pm`). Công việc được theo dõi trên bảng GitHub Projects “R05-K15 – Kế hoạch” với ba cột Todo, In Progress, Done và 18 thẻ ([[fig:board]]). Các thẻ chưa gán người phụ trách."));
   body.push(...fig("board.png", "Bảng công việc GitHub Projects của nhóm", 14.5, "board"));
-  body.push(P("[[tbl:dong-gop]] ghi nhiệm vụ và đóng góp của từng thành viên theo phân vai của nhóm."));
+  body.push(P("[[tbl:dong-gop]] ghi nhiệm vụ và đóng góp thực tế của từng thành viên, đã được các thành viên xác nhận qua phiếu đánh giá chéo ngày 29/11/2026."));
   body.push(...table([
     ["Họ tên", "Vai trò", "Nhiệm vụ đã thực hiện", "Sản phẩm"],
-    ["Nguyễn Thanh Tâm\n2312741", "Môi trường và DevOps", "Dựng Cal.com, cơ sở dữ liệu, seed data; ghim phiên bản; chạy test trên máy macOS", "README, tài liệu cài đặt, kết quả chạy chính thức"],
-    ["Võ Công Vinh\n2312800", "Phân tích hệ thống", "Đọc mã, vẽ kiến trúc và luồng dữ liệu; phân tích nguyên nhân gốc; đề xuất sửa", "Sơ đồ, `DEFECTS.md`, thí nghiệm khắc phục"],
-    ["Nguyễn Đức Tín\n2312774", "Tác giả test", "Thiết kế invariant và test case; viết bộ test (k6, Node.js, SQL)", "`race-tests/`, đặc tả test case"],
-    ["Ngô Quốc Trường Vĩ\n2312796", "Chạy test và báo cáo", "Chạy test, ghi kết quả; chạy lại trên máy Windows; viết báo cáo, slide, hướng dẫn", "`windows-race`, báo cáo, slide"],
+    ["Nguyễn Thanh Tâm\n2312741", "Môi trường, bộ test, báo cáo", "Dựng Cal.com, CSDL, seed data; mở rộng và chạy 20 test case trên macOS; CI; viết báo cáo, đóng gói", "README, `race-tests/`, kết quả chính thức, báo cáo"],
+    ["Võ Công Vinh\n2312800", "Phân tích hệ thống", "Đọc mã, vẽ kiến trúc; phân tích và đối chiếu nguyên nhân gốc với mã nguồn; slide bảo vệ", "Sơ đồ, `DEFECTS.md`, đối chiếu mã nguồn, slide"],
+    ["Nguyễn Đức Tín\n2312774", "Rà soát test case", "Rà soát 20 test case so với mã bộ test; đề xuất bổ sung assertion", "`ra-soat-testcase.md`"],
+    ["Ngô Quốc Trường Vĩ\n2312796", "Chạy test trên Windows", "Chạy lại 20 test case trên Windows 11 ở hai chế độ; ghi REPORT.md và kết quả gốc", "`windows-20-race`, `windows-20-sequential`"],
   ], [2.8, 2.2, 5, 3.4], "Nhiệm vụ và đóng góp của từng thành viên", { key: "dong-gop", size: 22 }));
 
   body.push(PN("**Lịch sử Git của kho** (đo từ `git log` tại thời điểm lập báo cáo):"));
   {
     const { execSync } = require("child_process");
-    const lines = execSync("git log --format=%an%x09%ad --date=short", { cwd: root, encoding: "utf8" }).trim().split("\n");
+    const rev = process.env.GIT_STAT_REV || "HEAD";
+    const short = execSync("git rev-parse --short " + rev, { cwd: root, encoding: "utf8" }).trim();
+    const lines = execSync("git log --format=%an%x09%ad --date=short " + rev, { cwd: root, encoding: "utf8" }).trim().split("\n");
     const by = new Map();
     for (const l of lines) {
       const [a, d] = l.split("\t");
@@ -826,7 +828,7 @@ function buildBody() {
     const rows = [["Tài khoản Git", "Số commit", "Tỉ lệ", "Commit đầu", "Commit cuối"]];
     for (const [a, e] of [...by.entries()].sort((x, y) => y[1].n - x[1].n)) rows.push([a, String(e.n), `${Math.round((100 * e.n) / lines.length)}%`, e.first, e.last]);
     body.push(...table(rows, [4, 1.8, 1.6, 2.6, 2.6], "Số commit của từng tài khoản Git", { center: [1, 2, 3, 4], key: "git-stat" }));
-    body.push(P(`Kho có ${lines.length} commit, ${by.size === 1 ? "tất cả thuộc về một tài khoản" : "thuộc " + by.size + " tài khoản"} ([[tbl:git-stat]]). Giảng viên yêu cầu lịch sử Git thể hiện sự tham gia của các thành viên; vì lịch sử hiện chưa phản ánh đóng góp của từng người, nhóm ghi nhận đóng góp bằng bản phân chia công việc và đánh giá chéo (peer review) nộp kèm theo, và sẽ trình bày trong buổi bảo vệ. Báo cáo này không suy diễn đóng góp từ số commit.`));
+    body.push(P(`Tại commit ${short} của nhánh main, kho có ${lines.length} commit, ${by.size === 1 ? "tất cả thuộc về một tài khoản" : "thuộc " + by.size + " tài khoản"} ([[tbl:git-stat]]). Giảng viên yêu cầu lịch sử Git thể hiện sự tham gia của các thành viên; vì lịch sử hiện chưa phản ánh đóng góp của từng người, nhóm ghi nhận đóng góp bằng bản phân chia công việc và đánh giá chéo (peer review) nộp kèm theo, và sẽ trình bày trong buổi bảo vệ. Báo cáo này không suy diễn đóng góp từ số commit. Theo phiếu đánh giá chéo của bốn thành viên (ngày 29/11/2026), phần trăm đóng góp trung bình là: Nguyễn Thanh Tâm 36%, Võ Công Vinh 26%, Nguyễn Đức Tín 18%, Ngô Quốc Trường Vĩ 20%.`));
   }
   body.push(H2("4.7. Khả năng tái lập"));
   body.push(P("Để người khác chạy lại được trên máy mới, nhóm ghim và lưu các thông tin sau:"));
@@ -873,10 +875,10 @@ function buildBody() {
   body.push(new Paragraph({ keepNext: true, children: runs("**Phân công công việc**") }));
   body.push(...table([
     ["Họ tên", "Công việc"],
-    ["Nguyễn Thanh Tâm", "- Dựng Cal.com, cơ sở dữ liệu, seed data, tài liệu cài đặt\n- Ghim phiên bản, môi trường chạy test trên máy macOS"],
-    ["Võ Công Vinh", "- Đọc mã, vẽ kiến trúc và luồng dữ liệu\n- Phân tích nguyên nhân gốc, đề xuất sửa lỗi"],
-    ["Nguyễn Đức Tín", "- Thiết kế invariant và test case\n- Viết bộ test (k6, Node.js, SQL)"],
-    ["Ngô Quốc Trường Vĩ", "- Chạy test, ghi kết quả, chạy lại trên máy Windows\n- Viết báo cáo, slide, tài liệu hướng dẫn"],
+    ["Nguyễn Thanh Tâm", "- Dựng Cal.com, CSDL, seed data; chạy test trên macOS\n- Mở rộng bộ test lên 20 test case; CI; báo cáo, đóng gói"],
+    ["Võ Công Vinh", "- Đọc mã, vẽ kiến trúc; phân tích và đối chiếu nguyên nhân gốc\n- Thí nghiệm khắc phục; slide bảo vệ cuối kỳ"],
+    ["Nguyễn Đức Tín", "- Rà soát 20 test case so với mã nguồn bộ test\n- Đề xuất bổ sung assertion (`ra-soat-testcase.md`)"],
+    ["Ngô Quốc Trường Vĩ", "- Chạy lại 20 test case trên máy Windows 11, hai chế độ\n- Ghi kết quả (REPORT.md), đưa kết quả gốc lên kho"],
   ], [3, 9], "Bảng phân công công việc"));
   body.push(new Paragraph({ keepNext: true, children: runs("**Tài liệu và bằng chứng đi kèm** (trong kho https://github.com/2312741-sudo/kiem_thu_pm)") }));
   body.push(...table([
